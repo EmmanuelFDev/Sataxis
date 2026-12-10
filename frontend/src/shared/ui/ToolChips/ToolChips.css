@@ -1,0 +1,50 @@
+/* ─────────────────────────────────────────────────────────
+ * ToolChips Component Styles & Animations
+ * ───────────────────────────────────────────────────────── */
+
+@keyframes toolchips-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes toolchips-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes toolchips-pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.toolchips-root {
+  --line: var(--border-soft, #e2e8f0);
+}
+
+.toolchips-fade-up {
+  animation: toolchips-fade-up 300ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}
+
+.toolchips-fade-in {
+  animation: toolchips-fade-in 300ms ease-out both;
+}
+
+.toolchips-pop-in {
+  animation: toolchips-pop-in 250ms cubic-bezier(0.23, 1, 0.32, 1) both;
+}

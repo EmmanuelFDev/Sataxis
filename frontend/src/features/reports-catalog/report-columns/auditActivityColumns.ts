@@ -1,0 +1,30 @@
+import type { ReportColumn } from '../reportsCatalogTypes';
+
+export const auditActivityColumns = [
+  { key: 'fecha', label: 'Fecha y hora', required: true },
+  { key: 'accion', label: 'Acción', required: true, valueDomain: 'AuditAction' },
+  { key: 'usuario', label: 'Ejecutado por', required: true },
+  { key: 'solicitado_por', label: 'Solicitado por' },
+  { key: 'categoria', label: 'Categoría', valueDomain: 'AuditCategory' },
+  { key: 'entidad', label: 'Entidad', valueDomain: 'AuditEntity' },
+  { key: 'registro', label: 'Registro' },
+  { key: 'campos_modificados', label: 'Campos modificados' },
+  { key: 'antes', label: 'Antes' },
+  { key: 'despues', label: 'Después' },
+  { key: 'motivo', label: 'Motivo' },
+  { key: 'resultado', label: 'Resultado', required: true, valueDomain: 'AuditResult' },
+  { key: 'cambio', label: 'Resumen del cambio' },
+  { key: 'modulo', label: 'Módulo', valueDomain: 'AuditModule' },
+  { key: 'severidad', label: 'Criticidad', valueDomain: 'Severity' },
+  { key: 'mensaje', label: 'Detalle de la solicitud' },
+  { key: 'detalle_error', label: 'Detalle del error' },
+  { key: 'error_code', label: 'Código de error' },
+  { key: 'metodo', label: 'Método' },
+  { key: 'ruta', label: 'Ruta' },
+  { key: 'fuente', label: 'Fuente' },
+  { key: 'tipo_evento', label: 'Tipo de evento', valueDomain: 'AuditEventType' },
+  { key: 'codigo', label: 'Código de evento', technical: true },
+  { key: 'autor_motivo', label: 'Motivo registrado por' },
+  { key: 'tarea_origen', label: 'Tarea de origen' },
+  { key: 'correlacion_tecnica', label: 'Correlación técnica' }
+] satisfies ReportColumn[];

@@ -1,0 +1,22 @@
+# Reglas de formato limitadas al código C# del backend.
+# Las firmas con dos o más parámetros y los records posicionales se mantienen
+# manualmente con un parámetro o componente por línea, porque Roslyn no ofrece
+# una regla estable que fuerce ese salto en todos los casos.
+
+[*.cs]
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_members_in_anonymous_types = true
+csharp_new_line_before_members_in_object_initializers = true
+csharp_new_line_between_query_expression_clauses = true
+csharp_preserve_single_line_blocks = false
+csharp_preserve_single_line_statements = false
+
+csharp_style_expression_bodied_methods = false:suggestion
+csharp_style_expression_bodied_constructors = false:suggestion
+csharp_style_expression_bodied_local_functions = false:suggestion
+csharp_style_expression_bodied_properties = when_on_single_line:suggestion
+csharp_style_expression_bodied_indexers = when_on_single_line:suggestion
+csharp_style_expression_bodied_accessors = when_on_single_line:suggestion
+csharp_style_expression_bodied_lambdas = when_on_single_line:suggestion
+
+dotnet_style_operator_placement_when_wrapping = beginning_of_line

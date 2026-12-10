@@ -1,0 +1,575 @@
+/* ==========================================================================
+   Sidebar Component Styles & Tokens (Sidebar.css)
+   ========================================================================== */
+
+:root {
+  --sidebar-width-expanded: 248px;
+  --sidebar-item-width-expanded: 100%;
+  --sidebar-width-collapsed: 8px;
+  --sidebar-width-mobile: 14.5rem;
+
+  /* Color System Tokens */
+  --sidebar-bg: transparent;
+  --sidebar-border: transparent;
+
+  /* Brand / Logo Colors */
+  --sidebar-brand-text: #09090b;
+  --sidebar-brand-accent: #0891b2;
+
+  /* Text Colors */
+  --sidebar-text: lch(37.776% 1.25 282 / 1);
+  --sidebar-text-hover: lch(20% 1.25 282 / 1);
+  --sidebar-text-active: lch(12% 1.25 282 / 1);
+
+  /* Background States */
+  --sidebar-item-bg: transparent;
+  --sidebar-item-hover-bg: #e1e1e28f;
+  --sidebar-item-active-bg: #e1e1e2;
+
+  /* Search Input Tokens */
+  --sidebar-padding: 0.625rem 0.62rem;
+  --sidebar-search-bg: transparent;
+  --sidebar-search-border: transparent;
+  --sidebar-search-focus-bg: transparent;
+  --sidebar-search-focus-border: #e1e1e2;
+  --sidebar-search-icon: lch(50% 1.25 282 / 1);
+
+  /* Triangle Icon Token */
+  --sidebar-triangle-color: currentColor;
+
+  /* Dimensions & Typography */
+  --sidebar-font-size: 13px;
+  --sidebar-font-weight: 500;
+  --sidebar-item-height: 28px;
+}
+
+.shell,
+.enterpriseShell,
+.unifiedShell,
+.shell.unifiedShell,
+.shell.enterpriseShell.unifiedShell,
+.enterpriseShell.unifiedShell {
+  display: grid !important;
+  grid-template-columns: var(--sidebar-width-expanded) minmax(0, 1fr) !important;
+  width: 100%;
+  min-height: 100vh;
+  background: var(--background-muted);
+  transition: grid-template-columns 0.2s ease-in-out;
+}
+
+.shell.sidebarCollapsed,
+.enterpriseShell.sidebarCollapsed,
+.unifiedShell.sidebarCollapsed,
+.shell.unifiedShell.sidebarCollapsed,
+.shell.enterpriseShell.unifiedShell.sidebarCollapsed {
+  grid-template-columns: var(--sidebar-width-collapsed, 8px) minmax(0, 1fr) !important;
+}
+
+.data-\[side\=left\]\:border-r[data-side="left"] {
+  border: 0px !important;
+}
+
+@media (max-width: 768px) {
+
+  .shell,
+  .enterpriseShell,
+  .unifiedShell,
+  .shell.unifiedShell,
+  .shell.enterpriseShell.unifiedShell,
+  .enterpriseShell.unifiedShell,
+  .shell.sidebarCollapsed,
+  .enterpriseShell.sidebarCollapsed,
+  .unifiedShell.sidebarCollapsed {
+    display: flex !important;
+    flex-direction: column !important;
+    grid-template-columns: 1fr !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+
+/* Sidebar Layout Container */
+.sidebarContainer {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  user-select: none;
+  background-color: var(--sidebar-bg);
+  border-right: 1px solid var(--sidebar-border);
+  transition: width 0.2s ease-in-out, opacity 0.15s ease-in-out;
+  width: 100%;
+  overflow: hidden !important;
+}
+
+.sidebarContainer.expanded {
+  width: var(--sidebar-width-expanded);
+  opacity: 1;
+  visibility: visible;
+  overflow: visible !important;
+  position: relative;
+}
+
+.sidebarContainer.collapsed {
+  width: var(--sidebar-width-collapsed, 8px) !important;
+  min-width: var(--sidebar-width-collapsed, 8px) !important;
+  max-width: var(--sidebar-width-collapsed, 8px) !important;
+  opacity: 0;
+  visibility: hidden;
+  overflow: hidden !important;
+  border-right: none;
+  pointer-events: none;
+}
+
+/* Header & Toggle */
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem;
+  padding-bottom: 0px;
+}
+
+.sidebarBrandText {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--sidebar-brand-text);
+}
+
+.sidebarBrandAccent {
+  color: var(--sidebar-brand-accent);
+}
+
+.sidebarToggleButton {
+  padding: 0.375rem;
+  background-color: transparent !important;
+  border-radius: 0.5rem;
+  color: var(--sidebar-text);
+  transition: background-color 0.15s ease, color 0.15s ease;
+  border: none;
+  cursor: auto;
+}
+
+.sidebarToggleButton:hover {
+  color: var(--sidebar-text-hover);
+  background-color: var(--sidebar-item-hover-bg) !important;
+}
+
+/* Search Box */
+.sidebarSearchWrapper {
+  padding: 0rem;
+  padding-bottom: 0rem;
+  padding-top: 0rem;
+}
+
+.sidebarSearchBox {
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: var(--sidebar-padding);
+  background-color: var(--sidebar-search-bg);
+  border: 1px solid var(--sidebar-search-border);
+  border-radius: 0.5rem;
+  font-size: var(--sidebar-font-size);
+  transition: all 0.15s ease;
+}
+
+.sidebarSearchIcon {
+  width: 14px;
+  height: 14px;
+  color: var(--sidebar-search-icon);
+  margin-right: 0.5rem;
+  flex-shrink: 0;
+}
+
+.sidebarSearchBox:focus-within {
+  background-color: var(--sidebar-search-focus-bg);
+  border-color: var(--sidebar-search-focus-border);
+  box-shadow: none;
+
+}
+
+.sidebarSearchInput {
+  width: 100%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--sidebar-text-active);
+  font-size: var(--sidebar-font-size);
+  font-weight: var(--sidebar-font-weight);
+}
+
+.sidebarSearchInput::placeholder {
+  color: var(--sidebar-text);
+}
+
+.sidebarSearchClear {
+  background: transparent;
+  border: none;
+  color: var(--sidebar-text);
+  font-size: 10px;
+  font-weight: bold;
+  margin-left: 4px;
+  cursor: auto !important;
+}
+
+.sidebarSearchClear:hover {
+  color: var(--sidebar-text-hover);
+}
+
+/* Navigation List */
+.sidebarNavList {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0.5rem 0.625rem;
+  width: var(--sidebar-width-expanded) !important;
+  min-width: var(--sidebar-width-expanded) !important;
+  max-width: var(--sidebar-width-expanded) !important;
+  box-sizing: border-box;
+}
+
+/*mobile*/
+@media (max-width: 768px) {
+  .sidebarNavList {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 100% !important;
+  }
+}
+
+/* Unified Sidebar Row */
+.sidebarRow,
+.sidebarItemButton,
+.sidebarNavLink {
+  width: 100%;
+  max-width: var(--sidebar-item-width-expanded);
+  height: var(--sidebar-item-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8px;
+  font-size: var(--sidebar-font-size);
+  font-weight: var(--sidebar-font-weight);
+  color: var(--sidebar-text);
+  border-radius: 0.375rem;
+  background-color: var(--sidebar-item-bg);
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+/* Hover states only for interactive links & buttons */
+a.sidebarRow:hover,
+button.sidebarRow:hover,
+a.sidebarNavLink:hover,
+button.sidebarItemButton:hover {
+  color: var(--sidebar-text-hover);
+  background-color: var(--sidebar-item-hover-bg);
+}
+
+/* Focus-within state for Search Bar / Inputs inside SidebarRow */
+.sidebarSearchWrapper .sidebarRow:focus-within {
+  background-color: var(--sidebar-item-hover-bg) !important;
+  color: var(--sidebar-text-active);
+}
+
+/* Explicitly disable hover on static containers */
+div.sidebarRow:not(:focus-within),
+div.sidebarRow:not(:focus-within):hover,
+.sidebarRow.noHover:not(:focus-within),
+.sidebarRow.noHover:not(:focus-within):hover {
+  background-color: transparent !important;
+  color: inherit !important;
+  cursor: default !important;
+}
+
+.sidebarRow.active,
+.sidebarItemButton.active,
+.sidebarNavLink.active {
+  color: var(--sidebar-text-active);
+  font-weight: 600;
+  background-color: var(--sidebar-item-active-bg);
+}
+
+/* Keyboard navigation focus indicator (ArrowUp/Down while search is focused) */
+.sidebarRow.sidebarRowKbSelected,
+a.sidebarRow.sidebarRowKbSelected,
+button.sidebarRow.sidebarRowKbSelected,
+div.sidebarRow.sidebarRowKbSelected,
+.sidebarRow.noHover.sidebarRowKbSelected {
+  background-color: var(--sidebar-item-active-bg) !important;
+  color: var(--sidebar-text-active) !important;
+  cursor: default;
+}
+
+/* ==========================================================================
+   Modern Submenu Tree Guide Line & Crossing Hover/Active Effect (shadcn-style)
+   ========================================================================== */
+.sidebarSubMenu {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-left: 0px;
+  margin-top: 2px;
+}
+
+.sidebarNestedMenu {
+  margin-left: 16px;
+  width: calc(100% - 16px);
+}
+
+/* Línea guía vertical continua usando ::after visible y alineada en left: 8px */
+.sidebarSubMenu::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 6px;
+  bottom: 6px;
+  width: 1px;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.123);
+  pointer-events: none;
+  z-index: 1;
+}
+
+:root[class~="dark"] .sidebarSubMenu::after {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* El pill del ítem atraviesa la línea guía hacia la izquierda iniciando en 0px */
+.sidebarSubRow {
+  position: relative;
+  width: 100% !important;
+  margin-left: 0 !important;
+  padding-left: 16px !important;
+  padding-right: 8px !important;
+  border-radius: 0.375rem !important;
+  z-index: 2;
+}
+
+/* Marca vertical activa usando ::after en exactamente left: 8px sobre la línea */
+.sidebarSubRow.active::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 5px;
+  bottom: 5px;
+  width: 2px;
+  transform: translateX(-50%);
+  background-color: var(--sidebar-text-active, #09090b);
+  border-radius: 9999px;
+  z-index: 3;
+}
+
+:root[class~="dark"] .sidebarSubRow.active::after {
+  background-color: #f4f4f5;
+}
+
+/* Collapsed Icon Link */
+.sidebarCollapsedIconLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin: 0 auto;
+  border-radius: 0.5rem;
+  color: var(--sidebar-text);
+  text-decoration: none !important;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebarCollapsedIconLink:hover {
+  color: var(--sidebar-text-hover);
+  background-color: var(--sidebar-item-hover-bg);
+}
+
+.sidebarCollapsedIconLink.active {
+  color: #ffffff;
+  background-color: #18181b;
+}
+
+/* Small Triangle Icon */
+.sidebarTriangle {
+  display: inline-block;
+  color: var(--sidebar-triangle-color);
+  transition: transform 0.15s ease;
+}
+
+.sidebarTriangle.open {
+  transform: rotate(90deg);
+}
+
+.sidebarTriangle.closed {
+  transform: rotate(0deg);
+}
+
+/* Sidebar Footer & Logout */
+.sidebarFooter {
+  margin-top: auto;
+  border-top: 1px solid rgba(228, 228, 231, 0.8);
+}
+
+
+.sidebarUserAvatar {
+  width: 21px !important;
+  height: 21px !important;
+  border-radius: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #ffffff !important;
+  font-size: 9px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.02em !important;
+}
+
+.sidebarUserAvatar {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 25px !important;
+  height: 25px !important;
+  border-radius: 9999px !important;
+  background: #1173fb !important;
+  color: #ffffff !important;
+  font-size: 9.5px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  flex-shrink: 0 !important;
+  user-select: none !important;
+  letter-spacing: 0.02em !important;
+}
+
+.sidebarLogoutButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 0.375rem;
+  color: #71717a;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.sidebarLogoutButton:hover {
+  color: #18181b !important;
+  background-color: #e1e1e2 !important;
+}
+
+/* Sidebar Nav Scrollbar - Accessible & Stable Layout */
+.sidebarNavScroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.18) transparent;
+  scrollbar-gutter: stable;
+}
+
+:root[class~="dark"] .sidebarNavScroll {
+  scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+}
+
+.sidebarNavScroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.sidebarNavScroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebarNavScroll::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.18);
+  border-radius: 9999px;
+}
+
+.sidebarNavScroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(0, 0, 0, 0.35);
+}
+
+:root[class~="dark"] .sidebarNavScroll::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+:root[class~="dark"] .sidebarNavScroll::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+/* ==========================================================================
+   Sidebar Resize Handle (Draggable Edge)
+   ========================================================================== */
+div[data-slot="sidebar"] {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 40 !important;
+  overflow: visible !important;
+}
+
+.sidebarContainer {
+  z-index: 40 !important;
+}
+
+div[data-slot="sidebar"][data-state="collapsed"] {
+  overflow: hidden !important;
+}
+
+.sidebarResizeHandle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: -5px;
+  width: 10px;
+  cursor: col-resize;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  touch-action: none;
+}
+
+.sidebarResizeLine {
+  position: absolute;
+  top: 6px;
+  bottom: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  border-radius: 9999px;
+  background-color: transparent;
+  transition: background-color 0.15s ease, width 0.15s ease;
+  pointer-events: none;
+}
+
+.sidebarResizeHandle:hover .sidebarResizeLine,
+.sidebarResizeHandle.isDragging .sidebarResizeLine {
+  background-color: #000000;
+  width: 3px;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+:root[class~="dark"] .sidebarResizeHandle:hover .sidebarResizeLine,
+:root[class~="dark"] .sidebarResizeHandle.isDragging .sidebarResizeLine {
+  background-color: #ffffff;
+  box-shadow: 0 0 4px rgba(255, 255, 255, 0.35);
+}
+
+/* Desactivar transiciones durante el arrastre activo para respuesta instantánea a 60fps */
+.shell.isResizing,
+.shell.isResizing .sidebarContainer,
+.shell.isResizing .sidebarNavList {
+  transition: none !important;
+}

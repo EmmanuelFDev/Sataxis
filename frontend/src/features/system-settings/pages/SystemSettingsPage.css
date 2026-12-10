@@ -1,0 +1,682 @@
+.systemSettingsPage {
+  --system-settings-content-width: 1040px;
+  --system-settings-surface: transparent;
+}
+
+.systemSettingsPage .systemSettingsContent {
+  background: var(--background-color);
+  padding-inline: 1rem;
+}
+
+.systemSettingsPage .systemSettingsForm {
+  width: min(100%, var(--system-settings-content-width));
+  margin-inline: auto;
+}
+
+.systemSettingsPage .systemSettingsFooter {
+  background: var(--background-color);
+  padding: 0.75rem 1rem;
+}
+
+.systemSettingsPage .systemSettingsFooterContent {
+  width: min(100%, var(--system-settings-content-width));
+  margin-inline: auto;
+}
+
+.systemSettingsPage .settingsSectionStack {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.systemSettingsPage .settingsSection {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.systemSettingsPage .settingsSectionStack {
+  gap: 1.5rem;
+}
+
+.systemSettingsPage .settingsGrid {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.systemSettingsPage .settingsColumns {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+  gap: 1.5rem;
+}
+
+.systemSettingsPage .settingsColumn {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.systemSettingsPage .settingsSection>.settingsPanelSection+.settingsPanelSection,
+.systemSettingsPage .settingsGrid>.settingsPanelSection+.settingsPanelSection,
+.systemSettingsPage .settingsColumn>.settingsPanelSection+.settingsPanelSection,
+.systemSettingsPage .settingsColumns>.settingsColumn+.settingsColumn,
+.systemSettingsPage .settingsSectionStack>.settingsSection+.settingsSection {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.systemSettingsPage .settingsPanelSection {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.systemSettingsPage .settingsPanel {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background: var(--system-settings-surface);
+}
+
+.systemSettingsPage .settingsPanelWide {
+  grid-column: 1 / -1;
+}
+
+.systemSettingsPage .settingsPanelHeader {
+  padding: 0 0 0.625rem;
+}
+
+.systemSettingsPage .settingsPanelBody {
+  display: flex;
+  min-width: 0;
+  margin: 0;
+  flex-direction: column;
+  gap: 0.875rem;
+}
+
+.systemSettingsPage .settingsSwitchList {
+  display: flex;
+  flex-direction: column;
+}
+
+.systemSettingsPage .settingsSwitchRow {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0;
+}
+
+.systemSettingsPage .settingsSwitchList>.settingsSwitchRow {
+  padding-block: 0.75rem;
+}
+
+.systemSettingsPage .settingsSwitchList>.settingsSwitchRow+.settingsSwitchRow {
+  border-top: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .settingsSwitchList>.settingsSwitchRow:first-child {
+  padding-top: 0;
+}
+
+.systemSettingsPage .settingsSwitchList>.settingsSwitchRow:last-child {
+  padding-bottom: 0;
+}
+
+.systemSettingsPage .settingsActionRow {
+  display: flex;
+  margin: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.systemSettingsPage .settingsFieldRow {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 28rem);
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.systemSettingsPage .settingsFieldControl {
+  width: 100%;
+  min-width: 0;
+  justify-self: end;
+}
+
+.systemSettingsPage .settingsFieldRowStacked {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+  gap: 0.5rem;
+}
+
+.systemSettingsPage .settingsFieldRowStacked .settingsFieldControl {
+  justify-self: stretch;
+}
+
+.systemSettingsPage .settingsFieldList {
+  gap: 0;
+}
+
+.systemSettingsPage .settingsFieldList>.settingsFieldRow {
+  padding-block: 0.75rem;
+}
+
+.systemSettingsPage .settingsFieldList>.settingsFieldRow:first-child {
+  padding-top: 0;
+}
+
+.systemSettingsPage .settingsFieldList>.settingsFieldRow:last-child {
+  padding-bottom: 0;
+}
+
+.systemSettingsPage .settingsFieldList>.settingsFieldRow+.settingsFieldRow {
+  border-top: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .settingsMailSenderFields>.settingsFieldRow:nth-child(2) {
+  border-top: 0;
+}
+
+.systemSettingsPage .settingsActionList {
+  display: flex;
+  flex-direction: column;
+}
+
+.systemSettingsPage .settingsActionList>.settingsActionRow {
+  padding-block: 0.75rem;
+}
+
+.systemSettingsPage .settingsActionList>.settingsActionRow:first-child {
+  padding-top: 0;
+}
+
+.systemSettingsPage .settingsActionList>.settingsActionRow:last-child {
+  padding-bottom: 0;
+}
+
+.systemSettingsPage .settingsActionList>.settingsActionRow+.settingsActionRow {
+  border-top: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .settingsPropertyList {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  margin: 0;
+}
+
+.systemSettingsPage .settingsPropertyRow {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(11rem, 0.4fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 1rem;
+  padding-block: 0.75rem;
+}
+
+.systemSettingsPage .settingsPropertyRow:first-child {
+  padding-top: 0;
+}
+
+.systemSettingsPage .settingsPropertyRow:last-child {
+  padding-bottom: 0;
+}
+
+.systemSettingsPage .settingsPropertyRow+.settingsPropertyRow {
+  border-top: 1px solid var(--border-soft);
+}
+
+@media (max-width: 640px) {
+  .systemSettingsPage .settingsPropertyRow {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.375rem;
+  }
+}
+
+.systemSettingsPage .settingsQueueList {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background: var(--system-settings-surface);
+}
+
+.systemSettingsPage .settingsQueueRow {
+  display: flex;
+  min-height: 4rem;
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.75rem 0.875rem;
+}
+
+.systemSettingsPage .settingsQueueRow+.settingsQueueRow {
+  border-top: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .settingsCompactList {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background: var(--system-settings-surface);
+}
+
+.systemSettingsPage .settingsCompactRow {
+  display: flex;
+
+  align-items: center;
+  gap: 0.875rem;
+  padding: 0.75rem 0.875rem;
+}
+
+.systemSettingsPage .settingsCompactRow+.settingsCompactRow {
+  border-top: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .premiumConfigSection {
+  display: flex;
+  width: 100%;
+  max-width: var(--system-settings-content-width);
+  margin-inline: auto;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0 0 2rem;
+}
+
+.systemSettingsPage .premiumConfigPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  min-width: 0;
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+  background: var(--system-settings-surface);
+  box-shadow: none;
+}
+
+.systemSettingsPage .premiumPanelTitle {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+}
+
+.systemSettingsPage .premiumPanelTitle>div {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.systemSettingsPage .premiumPanelTitle span,
+.systemSettingsPage .premiumConfigPanel>span:first-child {
+  color: var(--text-secondary-color);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.systemSettingsPage .premiumPanelTitle h3,
+.systemSettingsPage .premiumConfigPanel>h3 {
+  margin: 0;
+  color: var(--text-primary-color);
+  font-size: 0.95rem;
+  font-weight: 650;
+}
+
+.systemSettingsPage .premiumPanelTitle p,
+.systemSettingsPage .premiumConfigPanel>p {
+  margin: 0;
+  color: var(--text-subtitle-color);
+  font-size: 0.875rem;
+  line-height: 1.45;
+}
+
+.systemSettingsPage .premiumConfigFields {
+  display: grid;
+  width: 100%;
+  gap: 0.875rem;
+}
+
+.systemSettingsPage .premiumConfigFields.twoColumns {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.systemSettingsPage .premiumConfigFields.fourColumns {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.systemSettingsPage .premiumToggleRows {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.systemSettingsPage .premiumToggleRows:not(.compact) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.systemSettingsPage .premiumOverviewGrid,
+.systemSettingsPage .premiumGovernanceGrid,
+.systemSettingsPage .premiumAuditLinks {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.systemSettingsPage .premiumOverviewCard,
+.systemSettingsPage .premiumAuditLinks>a,
+.systemSettingsPage .premiumGovernanceGrid>article {
+  display: flex;
+  min-width: 0;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 0.65rem;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-primary-color);
+  text-align: left;
+}
+
+.systemSettingsPage .premiumOverviewCard:hover,
+.systemSettingsPage .premiumAuditLinks>a:hover,
+.systemSettingsPage .premiumGovernanceGrid>article:hover {
+  border-color: var(--border-color);
+  background: var(--background-muted);
+}
+
+.systemSettingsPage .premiumOverviewCard>span:nth-child(2),
+.systemSettingsPage .premiumAuditLinks>a>span {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.systemSettingsPage .premiumOverviewCard small,
+.systemSettingsPage .premiumAuditLinks small {
+  color: var(--text-secondary-color);
+  font-size: 0.75rem;
+}
+
+.systemSettingsPage .premiumOverviewCard strong,
+.systemSettingsPage .premiumAuditLinks strong {
+  color: var(--text-primary-color);
+  font-size: 0.875rem;
+}
+
+.systemSettingsPage .premiumOverviewCard em {
+  overflow: hidden;
+  color: var(--text-subtitle-color);
+  font-size: 0.75rem;
+  font-style: normal;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.systemSettingsPage .premiumOverviewIcon {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+  background: var(--background-muted);
+  color: var(--text-primary-color);
+}
+
+.systemSettingsPage .premiumOverviewColumns,
+.systemSettingsPage .premiumTemplateWorkspace {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.systemSettingsPage .premiumInfoBanner,
+.systemSettingsPage .premiumConfigFeedback {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.875rem 1rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 0.65rem;
+  background: transparent;
+  color: var(--text-primary-color);
+  box-shadow: none;
+}
+
+.systemSettingsPage .premiumConfigFeedback {
+  align-items: center;
+  margin-inline: 0.25rem;
+}
+
+.systemSettingsPage .premiumConfigFeedback p {
+  flex: 1;
+  margin: 0;
+}
+
+.systemSettingsPage .premiumConfigFeedback button {
+  color: var(--text-secondary-color);
+}
+
+.systemSettingsPage .premiumTemplateList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding-right: 0.75rem;
+  border-right: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .premiumTemplateList button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  color: var(--text-primary-color);
+  text-align: left;
+}
+
+.systemSettingsPage .premiumTemplateList button.active {
+  background: var(--background-muted);
+  font-weight: 600;
+}
+
+.systemSettingsPage .premiumTemplateList button span {
+  flex: 1;
+}
+
+.systemSettingsPage .premiumTemplateList button small {
+  color: var(--text-secondary-color);
+}
+
+.systemSettingsPage .premiumDemoMetrics,
+.systemSettingsPage .premiumWorkerSummary {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.systemSettingsPage .premiumDemoMetrics>div,
+.systemSettingsPage .premiumWorkerSummary>span {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border-soft);
+  border-radius: 0.5rem;
+  background: transparent;
+}
+
+.systemSettingsPage .premiumDemoMetrics span,
+.systemSettingsPage .premiumWorkerSummary {
+  color: var(--text-secondary-color);
+  font-size: 0.75rem;
+}
+
+.systemSettingsPage .premiumDemoMetrics strong,
+.systemSettingsPage .premiumWorkerSummary strong {
+  color: var(--text-primary-color);
+  font-size: 0.95rem;
+}
+
+.systemSettingsPage .premiumQueueTable {
+  overflow-x: auto;
+  border: 1px solid var(--border-soft);
+  border-radius: 0.65rem;
+}
+
+.systemSettingsPage .premiumQueueHeader,
+.systemSettingsPage .premiumQueueRow {
+  min-width: 980px;
+}
+
+.systemSettingsPage .premiumSummaryList {
+  display: grid;
+  gap: 0;
+  margin: 0;
+}
+
+.systemSettingsPage .premiumSummaryList>div {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.8fr) minmax(0, 1.2fr);
+  gap: 1rem;
+  padding-block: 0.55rem;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.systemSettingsPage .premiumSummaryList>div:last-child {
+  border-bottom: 0;
+}
+
+.systemSettingsPage dt {
+  color: var(--text-secondary-color);
+}
+
+.systemSettingsPage dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+  color: var(--text-primary-color);
+}
+
+@media (max-width: 960px) {
+
+  .systemSettingsPage .premiumOverviewGrid,
+  .systemSettingsPage .premiumGovernanceGrid,
+  .systemSettingsPage .premiumAuditLinks,
+  .systemSettingsPage .premiumDemoMetrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .systemSettingsPage .premiumConfigFields.fourColumns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .systemSettingsPage .settingsPanel {
+    padding: 1rem;
+  }
+
+  .systemSettingsPage .settingsPanelHeader {
+    padding-bottom: 0.75rem;
+  }
+
+  .systemSettingsPage .settingsSwitchList>.settingsSwitchRow {
+    min-height: 3.5rem;
+  }
+
+  .systemSettingsPage .settingsActionRow {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .systemSettingsPage .settingsFieldRow {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: stretch;
+    gap: 0.5rem;
+  }
+
+  .systemSettingsPage .settingsFieldControl {
+    justify-self: stretch;
+  }
+
+  .systemSettingsPage .premiumConfigSection {
+    padding-inline: 0;
+  }
+
+  .systemSettingsPage .premiumConfigFields.twoColumns,
+  .systemSettingsPage .premiumConfigFields.fourColumns,
+  .systemSettingsPage .premiumToggleRows:not(.compact),
+  .systemSettingsPage .premiumOverviewGrid,
+  .systemSettingsPage .premiumGovernanceGrid,
+  .systemSettingsPage .premiumAuditLinks,
+  .systemSettingsPage .premiumOverviewColumns,
+  .systemSettingsPage .premiumTemplateWorkspace,
+  .systemSettingsPage .premiumDemoMetrics,
+  .systemSettingsPage .premiumWorkerSummary {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .systemSettingsPage .premiumTemplateList {
+    flex-direction: row;
+    overflow-x: auto;
+    padding-right: 0;
+    padding-bottom: 0.5rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--border-soft);
+  }
+
+  .systemSettingsPage .premiumTemplateList button {
+    flex: 0 0 auto;
+  }
+}
+
+.settings-spotlight-target {
+  animation: settings-spotlight-pulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes settings-spotlight-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0.7);
+    border-color: #3b82f6 !important;
+  }
+
+  25% {
+    box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.28);
+    border-color: #3b82f6 !important;
+  }
+
+  60% {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+    border-color: #3b82f6 !important;
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(59, 130, 246, 0);
+  }
+}

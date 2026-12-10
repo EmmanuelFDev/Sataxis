@@ -1,0 +1,32 @@
+import type { ReportColumn } from '../reportsCatalogTypes';
+
+export const platformChangeEvidenceColumns = [
+  { key: 'fecha', label: 'Inicio', required: true },
+  { key: 'finalizado', label: 'Finalización' },
+  { key: 'tarea', label: 'Tarea de remediación' },
+  { key: 'cola', label: 'Elemento de cola' },
+  { key: 'correlacion_tecnica', label: 'Correlación técnica' },
+  { key: 'persona', label: 'Identidad', filterType: 'person' },
+  { key: 'legajo', label: 'Legajo' },
+  { key: 'cuenta', label: 'Cuenta' },
+  { key: 'cuenta_resuelta', label: 'Cuenta resuelta' },
+  { key: 'id_externo_cuenta', label: 'Identidad externa de Cuenta' },
+  { key: 'codigo_conector', label: 'Código del Conector' },
+  { key: 'conector', label: 'Conector' },
+  { key: 'plataforma', label: 'Proveedor técnico', valueDomain: 'PlatformProvider' },
+  { key: 'operacion', label: 'Operación', valueDomain: 'PlatformChangeOperation' },
+  { key: 'codigo_permiso', label: 'Código del Permiso Técnico' },
+  { key: 'permiso', label: 'Permiso Técnico' },
+  { key: 'recurso', label: 'ID del Recurso Técnico' },
+  { key: 'referencia_recurso', label: 'Referencia del Recurso' },
+  { key: 'identidad_recurso', label: 'Identidad resuelta del Recurso' },
+  { key: 'destino', label: 'Objeto destino' },
+  { key: 'resultado', label: 'Resultado del conector', valueDomain: null },
+  { key: 'verificacion', label: 'Verificación en plataforma', valueDomain: null },
+  { key: 'estado', label: 'Estado', required: true, valueDomain: 'PlatformEvidenceStatus' },
+  { key: 'detalle_resultado', label: 'Detalle técnico del resultado', sortable: false },
+  { key: 'detalle_verificacion', label: 'Detalle técnico de la verificación', sortable: false },
+  { key: 'error', label: 'Error' },
+  { key: 'huella_operacion', label: 'Huella de la operación efectiva' },
+  { key: 'fuente', label: 'Fuente de datos' }
+] satisfies ReportColumn[];

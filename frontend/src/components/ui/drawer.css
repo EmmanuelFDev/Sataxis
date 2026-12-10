@@ -1,0 +1,118 @@
+/* Drawer Resize Handle - Compatible con la estética de Sidebar.css */
+.drawerResizeHandle {
+  position: absolute;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  touch-action: none;
+  pointer-events: auto;
+}
+
+/* Para drawers anclados a la derecha (manija en borde izquierdo) */
+.drawerResizeHandle[data-direction="right"] {
+  top: 0;
+  bottom: 0;
+  left: -7px;
+  width: 14px;
+  cursor: col-resize;
+}
+
+.drawerResizeHandle[data-direction="right"] .drawerResizeLine {
+  top: 10px;
+  bottom: 10px;
+  left: 6px;
+  width: 2px;
+}
+
+/* Para drawers anclados a la izquierda (manija en borde derecho) */
+.drawerResizeHandle[data-direction="left"] {
+  top: 0;
+  bottom: 0;
+  right: -7px;
+  width: 14px;
+  cursor: col-resize;
+}
+
+.drawerResizeHandle[data-direction="left"] .drawerResizeLine {
+  top: 10px;
+  bottom: 10px;
+  right: 6px;
+  width: 2px;
+}
+
+/* Para drawers anclados abajo (manija en borde superior) */
+.drawerResizeHandle[data-direction="down"] {
+  left: 0;
+  right: 0;
+  top: -7px;
+  height: 14px;
+  cursor: row-resize;
+}
+
+.drawerResizeHandle[data-direction="down"] .drawerResizeLine {
+  left: 10px;
+  right: 10px;
+  top: 6px;
+  height: 2px;
+}
+
+/* Para drawers anclados arriba (manija en borde inferior) */
+.drawerResizeHandle[data-direction="up"] {
+  left: 0;
+  right: 0;
+  bottom: -7px;
+  height: 14px;
+  cursor: row-resize;
+}
+
+.drawerResizeHandle[data-direction="up"] .drawerResizeLine {
+  left: 10px;
+  right: 10px;
+  bottom: 6px;
+  height: 2px;
+}
+
+.drawerResizeLine {
+  position: absolute;
+  border-radius: 9999px;
+  background-color: transparent;
+  transition: background-color 0.15s ease, width 0.15s ease, height 0.15s ease;
+  pointer-events: none;
+}
+
+/* Hover y arrastre activo: idéntico a Sidebar.css */
+.drawerResizeHandle:hover .drawerResizeLine,
+.drawerResizeHandle.isDragging .drawerResizeLine {
+  background-color: #000000;
+  /*   box-shadow: 0 0 5px rgba(0, 0, 0, 0.35);
+ */
+}
+
+.drawerResizeHandle[data-axis="x"]:hover .drawerResizeLine,
+.drawerResizeHandle[data-axis="x"].isDragging .drawerResizeLine {
+  width: 3px;
+}
+
+.drawerResizeHandle[data-axis="y"]:hover .drawerResizeLine,
+.drawerResizeHandle[data-axis="y"].isDragging .drawerResizeLine {
+  height: 3px;
+}
+
+:root[class~="dark"] .drawerResizeHandle:hover .drawerResizeLine,
+:root[class~="dark"] .drawerResizeHandle.isDragging .drawerResizeLine {
+  background-color: #ffffff;
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.45);
+}
+
+/* Desactivar transiciones durante el arrastre activo para fluidez a 60fps */
+[data-slot="drawer-popup"].isResizing,
+[data-slot="splitlayout-detail"].isResizing {
+  transition: none !important;
+}
+
+[data-slot="drawer-popup"].isResizing *,
+[data-slot="splitlayout-detail"].isResizing * {
+  user-select: none !important;
+}

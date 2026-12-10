@@ -1,0 +1,146 @@
+.certificationRunReport {
+  min-width: 0;
+  background: var(--background-color);
+}
+
+.certificationRunReport .campaignPremiumPanel,
+.certificationRunReport .campaignPremiumTechnical {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--border-soft);
+  border-radius: .75rem;
+  background: var(--background-color);
+  box-shadow: none;
+}
+
+.certificationRunReport .campaignPremiumPanelTitle {
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+
+.certificationRunReport .campaignPremiumPanelTitle h3,
+.certificationRunReport .campaignPremiumPanelTitle > strong,
+.certificationRunReport .campaignPremiumEmpty strong,
+.certificationRunReport .campaignPremiumTechnical summary,
+.certificationRunReport .campaignPremiumTechnicalGrid strong,
+.certificationRunReport .campaignDistributionRow strong,
+.certificationRunReport .campaignPremiumEvidence dd {
+  color: var(--text-primary-color);
+  font-weight: 600;
+}
+
+.certificationRunReport .campaignPremiumPanelTitle p,
+.certificationRunReport .campaignPremiumPanelTitle > div > span,
+.certificationRunReport .campaignPremiumEmpty,
+.certificationRunReport .campaignPremiumTechnicalGrid span,
+.certificationRunReport .campaignDistributionRow,
+.certificationRunReport .campaignDistributionRow small,
+.certificationRunReport .campaignPremiumEvidence dt {
+  color: var(--text-secondary-color);
+}
+
+.certificationRunReport .campaignPremiumEmpty,
+.certificationRunReport .campaignPremiumTechnicalGrid > div,
+.certificationRunReport .campaignPremiumTechnical pre {
+  background: var(--background-muted);
+  border-color: var(--border-soft);
+  color: var(--text-primary-color);
+}
+
+.certificationRunReport .campaignPremiumEvidence > div {
+  border-color: var(--border-soft);
+}
+
+.certificationRunReport .campaignPremiumEvidence dd,
+.certificationRunReport .campaignEvidenceHash,
+.certificationRunReport .campaignPremiumTechnicalGrid strong {
+  overflow-wrap: anywhere;
+}
+
+.certificationRunReport .campaignPremiumTechnicalGrid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  padding: 1rem 0;
+}
+
+.certificationRunReport .campaignPremiumTechnical pre {
+  max-height: 28rem;
+  overflow: auto;
+}
+
+.certificationReportLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  padding: .375rem .75rem;
+  border: 1px solid var(--border-soft);
+  border-radius: .5rem;
+  font-size: .75rem;
+  font-weight: 500;
+  color: var(--text-primary-color);
+  text-decoration: none;
+}
+
+.certificationReportLink:hover {
+  background: var(--background-muted);
+}
+
+.certificationRunReport .MuiDataGrid-cell small {
+  display: block;
+  color: var(--text-secondary-color);
+}
+
+.certificationRunReport .MuiDataGrid-root.MuiDataGrid-autoHeight {
+  min-height: 0 !important;
+  max-height: none;
+}
+
+/* Las tablas del informe no virtualizan filas: su altura sigue el contenido. */
+.certificationRunReport .MuiDataGrid-autoHeight .MuiDataGrid-virtualScrollerRenderZone {
+  position: relative !important;
+  transform: none !important;
+}
+
+/* El Resumen crece con su contenido; no hereda la altura de un catálogo. */
+.sharedDataGrid.sharedDataGridSm.certificationSummaryIncidents,
+.sharedDataGrid.sharedDataGridSm.certificationSummaryCoverage {
+  height: auto;
+  min-height: 0;
+  max-height: none;
+}
+
+.certificationSummaryIncidents .MuiDataGrid-virtualScrollerRenderZone,
+.certificationSummaryCoverage .MuiDataGrid-virtualScrollerRenderZone {
+  position: relative !important;
+  transform: none !important;
+}
+
+.certificationSummarySection .truncate,
+.certificationSummaryCoverage .truncate,
+.certificationSummaryScope .truncate,
+.certificationSummaryProperties .truncate {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  overflow-wrap: anywhere;
+}
+
+.certificationSummarySection .justify-between,
+.certificationSummaryScope .justify-between {
+  gap: .75rem;
+}
+
+.certificationSummarySection .items-baseline,
+.certificationSummaryKpis .items-baseline {
+  flex-wrap: wrap;
+}
+
+.certificationSummaryKpis .group {
+  min-width: 0;
+  max-width: 18rem;
+}
+
+.certificationSummaryKpis .uppercase {
+  white-space: normal;
+  line-height: 1.4;
+}

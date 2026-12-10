@@ -1,0 +1,20 @@
+.operationExecutionFields .operationExecutionInline {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 0.75rem;
+}
+
+.operationExecutionFields .operationExecutionInline > label {
+  display: inline-flex;
+  width: auto;
+  margin: 0;
+  white-space: nowrap;
+}
+
+.operationExecutionFields input.operationExecutionInput {
+  width: 6rem;
+  min-width: 4.5rem;
+  max-width: 6rem;
+  flex: 0 0 6rem;
+}

@@ -1,0 +1,6 @@
+
+/* Progreso persistente de operaciones batch de datos de prueba. */
+.premiumTestDataProgress { display: grid; gap: 14px; }
+.premiumProgressTrack { height: 10px; width: 100%; overflow: hidden; border-radius: 999px; background: #e8eef8; box-shadow: inset 0 0 0 1px rgba(31,78,140,.08); }
+.premiumProgressTrack > span { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#155eef,#2e90fa); transition: width .35s ease; }
+.premiumInfoBanner.error { border-color: #f7b4b4; background: #fff1f1; color: #9c1c1c; }

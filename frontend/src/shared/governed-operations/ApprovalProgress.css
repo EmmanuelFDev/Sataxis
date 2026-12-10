@@ -1,0 +1,11 @@
+.approval-progress-list {
+  container: approval-progress / inline-size;
+}
+
+@container approval-progress (max-width: 420px) {
+  .approval-progress-list .approval-progress-property {
+    /* Las utilidades del proyecto usan important: true. */
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 0.25rem !important;
+  }
+}

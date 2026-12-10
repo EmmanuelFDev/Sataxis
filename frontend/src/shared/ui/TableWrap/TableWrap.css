@@ -1,0 +1,10 @@
+.TableWrap {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid var(--table-border-color, var(--border-color)) !important;
+    border-radius: 18px;
+}

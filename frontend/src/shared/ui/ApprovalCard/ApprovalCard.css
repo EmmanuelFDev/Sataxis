@@ -1,0 +1,36 @@
+/* ─────────────────────────────────────────────────────────
+ * ApprovalCard Component Styles & Animations
+ * ───────────────────────────────────────────────────────── */
+
+.approval-card-corner-bottom-right {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 99999;
+}
+
+.approval-card-corner-top-right {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 99999;
+}
+
+.approval-card-corner-bottom-left {
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  z-index: 99999;
+}
+
+.approval-card-corner-top-left {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  z-index: 99999;
+}
+
+.approval-card-inline {
+  position: relative;
+  width: 100%;
+}

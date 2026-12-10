@@ -1,0 +1,8 @@
+{
+  "version": "",
+  "edition": "Enterprise",
+  "name": "agile-labor-role-certification-demo-ad-sql",
+  "build": "production",
+  "menuVersion": "iam-enterprise-model",
+  "releaseRevision": "production-governance-real-platforms"
+}

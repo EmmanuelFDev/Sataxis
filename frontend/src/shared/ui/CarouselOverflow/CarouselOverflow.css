@@ -1,0 +1,57 @@
+/* ─────────────────────────────────────────────────────────
+ * CarouselOverflow Styles
+ * ───────────────────────────────────────────────────────── */
+
+.carousel-overflow-scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.carousel-overflow-scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-overflow-container {
+  isolation: isolate;
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+}
+
+.carousel-overflow-track {
+  transition: mask-image 0.15s ease-out, -webkit-mask-image 0.15s ease-out;
+  will-change: mask-image, -webkit-mask-image;
+}
+
+.carousel-overflow-edge-control {
+  width: 3.5rem;
+  color: var(--text-primary-color, #0f172a);
+  opacity: 0;
+  pointer-events: none;
+  touch-action: manipulation;
+  transition: opacity 150ms ease-out;
+}
+
+.carousel-overflow-edge-control--visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.carousel-overflow-edge-control svg {
+  display: block;
+  flex: none;
+  opacity: 1;
+  stroke: currentColor;
+}
+
+.carousel-overflow-edge-control:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: -2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .carousel-overflow-edge-control,
+  .carousel-overflow-track {
+    transition: none;
+  }
+}

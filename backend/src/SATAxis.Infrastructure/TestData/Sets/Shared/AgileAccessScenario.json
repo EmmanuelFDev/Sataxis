@@ -1,0 +1,28 @@
+{
+  "Roles": [
+    {"Code": "PRODUCT-OWNER", "Name": "Responsable de producto", "GroupCode": "RP", "Criticality": "Medium"},
+    {"Code": "TECH-LEAD", "Name": "Líder técnico", "GroupCode": "LT", "Criticality": "Medium"},
+    {"Code": "SECURITY-CHAMPION", "Name": "Referente de seguridad", "GroupCode": "RS", "Criticality": "High"},
+    {"Code": "BUSINESS-ANALYST", "Name": "Analista funcional", "GroupCode": "AF", "Criticality": "Medium"},
+    {"Code": "TRIBE-COORDINATOR", "Name": "Coordinador de Tribe", "GroupCode": "CT", "Criticality": "Medium"},
+    {"Code": "QA-ANALYST", "Name": "Analista QA", "GroupCode": "QA", "Criticality": "Medium"},
+    {"Code": "CHAPTER-MEMBER", "Name": "Integrante de Chapter", "GroupCode": "IC", "Criticality": "Medium"}
+  ],
+  "Structures": [
+    {"Type": "Tribe", "Code": "TRIBE-01", "Name": "Tribe Identidad Segura", "GroupCode": "T_IDE", "Roles": ["BUSINESS-ANALYST", "SECURITY-CHAMPION", "TRIBE-COORDINATOR"]},
+    {"Type": "Squad", "Code": "SQUAD-01-01", "Name": "Identidad Segura Squad 1", "GroupCode": "S_IDE1", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Squad", "Code": "SQUAD-01-02", "Name": "Identidad Segura Squad 2", "GroupCode": "S_IDE2", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Tribe", "Code": "TRIBE-02", "Name": "Tribe Finanzas Digitales", "GroupCode": "T_FIN", "Roles": ["BUSINESS-ANALYST", "SECURITY-CHAMPION", "TRIBE-COORDINATOR"]},
+    {"Type": "Squad", "Code": "SQUAD-02-01", "Name": "Finanzas Digitales Squad 1", "GroupCode": "S_FIN1", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Squad", "Code": "SQUAD-02-02", "Name": "Finanzas Digitales Squad 2", "GroupCode": "S_FIN2", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Tribe", "Code": "TRIBE-03", "Name": "Tribe Operaciones Confiables", "GroupCode": "T_OPE", "Roles": ["BUSINESS-ANALYST", "SECURITY-CHAMPION", "TRIBE-COORDINATOR"]},
+    {"Type": "Squad", "Code": "SQUAD-03-01", "Name": "Operaciones Confiables Squad 1", "GroupCode": "S_OPE1", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Squad", "Code": "SQUAD-03-02", "Name": "Operaciones Confiables Squad 2", "GroupCode": "S_OPE2", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Tribe", "Code": "TRIBE-04", "Name": "Tribe Experiencia de Clientes", "GroupCode": "T_CLI", "Roles": ["BUSINESS-ANALYST", "SECURITY-CHAMPION", "TRIBE-COORDINATOR"]},
+    {"Type": "Squad", "Code": "SQUAD-04-01", "Name": "Experiencia de Clientes Squad 1", "GroupCode": "S_CLI1", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Squad", "Code": "SQUAD-04-02", "Name": "Experiencia de Clientes Squad 2", "GroupCode": "S_CLI2", "Roles": ["PRODUCT-OWNER", "TECH-LEAD", "QA-ANALYST"]},
+    {"Type": "Chapter", "Code": "CHAPTER-SEC", "Name": "Capítulo de Seguridad", "GroupCode": "C_SEG", "Roles": ["SECURITY-CHAMPION", "TECH-LEAD", "CHAPTER-MEMBER"]},
+    {"Type": "Chapter", "Code": "CHAPTER-ENG", "Name": "Capítulo de Ingeniería", "GroupCode": "C_ING", "Roles": ["SECURITY-CHAMPION", "TECH-LEAD", "CHAPTER-MEMBER"]},
+    {"Type": "Guild", "Code": "GUILD-IAM", "Name": "Guild de Identidades", "GroupCode": "G_IAM", "Roles": ["BUSINESS-ANALYST"]}
+  ]
+}

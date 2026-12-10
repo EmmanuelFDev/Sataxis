@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SATAxis.Worker</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="SATAxis.Application.Tests" />
+    <ProjectReference Include="..\SATAxis.Domain\SATAxis.Domain.csproj" />
+    <ProjectReference Include="..\SATAxis.Application\SATAxis.Application.csproj" />
+    <ProjectReference Include="..\SATAxis.Infrastructure\SATAxis.Infrastructure.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="8.0.1" />
+    <PackageReference Include="Microsoft.Playwright" Version="1.63.0" />
+  </ItemGroup>
+</Project>

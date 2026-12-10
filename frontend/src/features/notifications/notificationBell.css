@@ -1,0 +1,112 @@
+.notification-bell-trigger {
+  position: relative;
+  overflow: visible !important;
+}
+
+.notification-bell-trigger,
+.notification-bell-trigger:hover,
+.notification-bell-trigger:focus,
+.notification-bell-trigger:focus-visible,
+.notification-bell-trigger:active {
+  border: 0 !important;
+  outline: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.notification-bell-trigger-wrapper,
+.notification-bell-trigger-wrapper:focus,
+.notification-bell-trigger-wrapper:focus-visible,
+.notification-bell-trigger-wrapper:focus-within,
+.notification-bell-trigger-wrapper:focus-within *,
+.notification-bell-trigger-wrapper *:focus,
+.notification-bell-trigger-wrapper *:focus-visible {
+  border: 0 !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.notification-bell-indicator {
+  position: absolute;
+  top: 0.25rem;
+  right: 0.25rem;
+  z-index: 1;
+  width: 0.5rem;
+  height: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 9999px;
+  background: var(--notification-indicator-color, #2563eb);
+  pointer-events: none;
+  overflow: hidden;
+  transform: translateZ(0);
+  transition:
+    top 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    right 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    width 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    height 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    padding 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.notification-bell-indicator--count {
+  top: -0.2rem;
+  right: -0.25rem;
+  width: 1.15rem;
+  height: 1.15rem;
+  padding: 0;
+  color: #fff;
+  font-size: 0.625rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.notification-bell-indicator--count-medium {
+  width: 1.35rem;
+}
+
+.notification-bell-indicator--count-wide {
+  width: 1.65rem;
+}
+
+.notification-bell-indicator-count-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateZ(0);
+  animation: notification-bell-count-text 1.6s ease both;
+}
+
+@keyframes notification-bell-count-text {
+  0%, 7% { opacity: 0; }
+  16%, 78% { opacity: 1; }
+  92%, 100% { opacity: 0; }
+}
+
+.notification-bell-arrival {
+  animation: notification-bell-arrival 1s ease-in-out;
+  transform-origin: 50% 15%;
+}
+
+@keyframes notification-bell-arrival {
+  0%, 100% { transform: rotate(0); }
+  20% { transform: rotate(-18deg); }
+  40% { transform: rotate(14deg); }
+  60% { transform: rotate(-10deg); }
+  80% { transform: rotate(6deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notification-bell-arrival { animation-name: notification-bell-arrival-reduced; }
+  .notification-bell-indicator { transition: none; }
+  .notification-bell-indicator-count-text { animation: none; opacity: 1; }
+}
+
+@keyframes notification-bell-arrival-reduced {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .45; }
+}

@@ -1,0 +1,38 @@
+.connectorMechanismList {
+  gap: 2rem;
+}
+
+.connectorMechanismSection {
+  min-width: 0;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.75rem;
+}
+
+.connectorMechanismSection > :first-child {
+  margin: -1.25rem -1.25rem 0;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border-color);
+  border-radius: 0.75rem 0.75rem 0 0;
+  background: var(--background-muted);
+}
+
+.connectorOperationSection {
+  min-width: 0;
+  flex-shrink: 0;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--border-color);
+  border-radius: 0.5rem;
+  background: var(--background-muted);
+}
+
+.connectorOperationSection + .connectorOperationSection {
+  margin-top: 1rem;
+}
+
+.connectorOperationSection > :first-child {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border-color);
+}

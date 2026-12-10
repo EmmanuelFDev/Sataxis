@@ -1,0 +1,79 @@
+.connectorModalEditor {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  color: var(--text-primary-color);
+}
+
+.connectorModalContent {
+  padding: 0;
+  overscroll-behavior: contain;
+}
+
+.runsTable {
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.runsTable .sharedDataGrid {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+}
+
+.runsTable .MuiDataGrid-main,
+.runsTable .MuiDataGrid-virtualScroller,
+.runsTable .MuiDataGrid-topContainer,
+.runsTable .MuiDataGrid-columnHeaders,
+.runsTable .MuiDataGrid-columnHeader,
+.runsTable .MuiDataGrid-scrollbarFiller,
+.runsTable .MuiDataGrid-filler,
+.runsTable .MuiDataGrid-row,
+.runsTable .MuiDataGrid-cell {
+  background: transparent !important;
+}
+
+.runsTable .MuiDataGrid-main,
+.runsTable .MuiDataGrid-virtualScroller {
+  min-height: 0;
+}
+
+.connectorConnectionSummary {
+  box-shadow: inset 3px 0 0 rgb(59 130 246 / 0.35);
+}
+
+.connectorModalEditor fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.connectorModalEditor input[type="checkbox"] {
+  width: auto;
+  flex-shrink: 0;
+}
+
+.connectorModalEditor textarea {
+  resize: vertical;
+  max-width: 100%;
+}
+
+.connectorModalFooter {
+  display: flex;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: color-mix(in srgb, var(--background-muted) 55%, var(--background-color));
+}

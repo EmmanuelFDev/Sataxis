@@ -1,0 +1,21 @@
+<svg width="420" height="86" viewBox="0 0 420 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="420" y2="86" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0EA5E9"/>
+      <stop offset="0.55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="a" x1="244" y1="9" x2="322" y2="83" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#16A6D9"/>
+      <stop offset="1" stop-color="#0277BD"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="418.5" height="84.5" rx="24" fill="white" fill-opacity="0.76" stroke="#DDE7F3" stroke-width="1.5"/>
+  <path d="M274.5 19.3c11.1-12.4 31.6-3.8 31.7 12.8.1 4.2 3.4 7.7 7.6 7.9 17.2.6 24.4 22.7 10.4 32.7-3.5 2.5-4.7 7.2-2.8 11 7.7 15.4-10.3 30.5-23.4 19.6-3.3-2.8-8.1-2.8-11.5 0-13.1 10.9-31.1-4.2-23.4-19.6 1.9-3.8.7-8.5-2.8-11-14-10-6.8-32.1 10.4-32.7 4.2-.2 7.5-3.7 7.6-7.9.1-4.8 1.8-9.1 4.2-12.8Z" fill="url(#a)" transform="translate(30 -8) scale(.62)"/>
+  <circle cx="213.3" cy="42.3" r="11.8" fill="#BFE8F6" stroke="#0F83AF" stroke-width="3"/>
+  <circle cx="252" cy="17" r="9" fill="#F8C600"/>
+  <text x="28" y="53" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="-2.2" fill="#0F172A">SAT</text>
+  <text x="111" y="53" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="750" letter-spacing="-2" fill="#1DA9FF">Axis</text>
+  <text x="286" y="36" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="2.3" fill="#2563EB">ACCESS</text>
+  <text x="286" y="55" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="2.3" fill="#64748B">CERTIFICATION</text>
+</svg>

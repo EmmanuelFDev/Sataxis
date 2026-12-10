@@ -1,0 +1,43 @@
+.btn-primary-custom {
+    background: linear-gradient(180deg, rgba(61, 63, 68, 0.85) 0%, rgba(3, 7, 18, 0.95) 100%) !important;
+    color: rgba(251, 252, 252, 1) !important;
+    text-shadow: 0px 1px 0px rgba(0, 0, 0, 0.9) !important;
+    border: none !important;
+    box-shadow: inset 0px 1px 1px rgba(255, 255, 255, 0.25), inset 0px 0px 0px 1px rgba(255, 255, 255, 0.03), inset 0px -2px 1px -1px rgba(0, 0, 0, 0.7) !important;
+    font-weight: 400 !important;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-primary-custom:hover {
+    opacity: 0.9;
+}
+
+button.btn-primary-custom:focus,
+button.btn-primary-custom:focus-visible,
+.x-focus-ring.btn-primary-custom:focus,
+.x-focus-ring.btn-primary-custom:focus-visible {
+    outline: none !important;
+    box-shadow: inset 0px 1px 1px rgba(255, 255, 255, 0.25), inset 0px 0px 0px 1px rgba(255, 255, 255, 0.03), inset 0px -2px 1px -1px rgba(0, 0, 0, 0.7) !important;
+}
+
+.btn-outline-custom {
+    background-color: #ffffff !important;
+    border: 1px solid var(--border-soft) !important;
+    color: #334155 !important;
+    font-weight: 500 !important;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.04) !important;
+    transition: all 0.2s ease;
+}
+
+.btn-outline-custom:hover {
+    background-color: #f8fafc !important;
+    border-color: #7878781f !important;
+    color: #0f172a !important;
+}
+
+button.btn-outline-custom:focus,
+button.btn-outline-custom:focus-visible {
+    outline: none !important;
+    box-shadow: 0 0 0 2px rgba(203, 213, 225, 0.5) !important;
+}

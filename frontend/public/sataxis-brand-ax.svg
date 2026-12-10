@@ -1,0 +1,30 @@
+<svg width="420" height="96" viewBox="0 0 420 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SATAxis">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="110" y2="100" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19B7E8"/>
+      <stop offset="1" stop-color="#1765D1"/>
+    </linearGradient>
+    <linearGradient id="axis" x1="154" y1="26" x2="278" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.48" stop-color="#1765D1"/>
+      <stop offset="1" stop-color="#13AEE6"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="130" height="130" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="18" y="13" width="70" height="70" rx="18" fill="#ffffff"/>
+    <path d="M18 31C18 21.1 26.1 13 36 13H70C80 13 88 21.1 88 31V45C80.4 39.5 73.5 40.4 67 45.6C58.4 52.4 49.5 53.2 39.8 47.7C31.7 43.1 24.4 43.7 18 49.2V31Z" fill="#05070C"/>
+    <path d="M18 49.2C24.4 43.7 31.7 43.1 39.8 47.7C49.5 53.2 58.4 52.4 67 45.6C73.5 40.4 80.4 39.5 88 45V65C88 74.9 80 83 70 83H36C26.1 83 18 74.9 18 65V49.2Z" fill="url(#blue)"/>
+    <circle cx="72" cy="29" r="9" fill="#ffffff"/>
+    <circle cx="55" cy="28" r="5.5" fill="#ffffff" opacity="0.95"/>
+    <text x="36" y="57" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="25" font-weight="900" letter-spacing="-1.5" fill="#ffffff">AX</text>
+  </g>
+
+  <text x="110" y="62" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="900" letter-spacing="-2.2" fill="#0F172A">SAT</text>
+  <text x="187" y="62" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="850" letter-spacing="-2.4" fill="#1DA9FF">Axis</text>
+  <circle cx="298" cy="34" r="7" fill="#F7C600"/>
+  <circle cx="318" cy="54" r="8" fill="#13AEE6" opacity="0.95"/>
+</svg>

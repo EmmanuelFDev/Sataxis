@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <Compile Include="../../../tools/SapTestDataSetup/SapZonalScenario.cs" Link="SapTestData/SapZonalScenario.cs" />
+    <Compile Include="../../../tools/SapTestDataSetup/SapPreparationCredential.cs" Link="SapTestData/SapPreparationCredential.cs" />
+    <Compile Include="../../../tools/SapTestDataSetup/SapTestConnectionValidation.cs" Link="SapTestData/SapTestConnectionValidation.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SATAxis.Application\SATAxis.Application.csproj" />
+    <ProjectReference Include="..\..\src\SATAxis.Infrastructure\SATAxis.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\SATAxis.Api\SATAxis.Api.csproj" />
+    <ProjectReference Include="..\..\src\SATAxis.Worker\SATAxis.Worker.csproj" />
+    <ProjectReference Include="..\SATAxis.ExternalProcessTestAdapter\SATAxis.ExternalProcessTestAdapter.csproj" ReferenceOutputAssembly="false" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(SapNcoDirectory)' != ''">
+    <ProjectReference Include="..\..\src\SATAxis.Sap.Bridge\SATAxis.Sap.Bridge.csproj" ReferenceOutputAssembly="false" SkipGetTargetFrameworkProperties="true" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.11.1" />
+    <PackageReference Include="xunit" Version="2.9.0" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.8" />
+  </ItemGroup>
+</Project>

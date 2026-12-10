@@ -1,0 +1,14 @@
+{
+  "product": "SATAxis",
+  "edition": "Enterprise",
+  "version": "",
+  "build": "production",
+  "apiBaseUrl": "https://api.sataxislocal.nova.com.ar",
+  "apiUseBrowserHost": false,
+  "apiScheme": "https",
+  "apiPort": 443,
+  "publicWebBaseUrl": "https://sataxislocal.nova.com.ar",
+  "menuVersion": "iam-enterprise-model",
+  "uiVersion": "",
+  "releaseRevision": "production-governance-real-platforms"
+}

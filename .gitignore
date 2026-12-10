@@ -1,0 +1,40 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-certification-pdf/
+frontend/coverage/
+frontend/.vite/
+
+# Backend
+**/bin/
+**/obj/
+**/TestResults/
+**/logs/
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+**/appsettings.Development.json
+**/appsettings.Production.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.cer
+*.crt
+*.bak
+*.mdf
+*.ldf
+
+# Herramientas y editores
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

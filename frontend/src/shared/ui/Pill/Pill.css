@@ -1,0 +1,342 @@
+.sharedPill {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+  padding: 2.5px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+}
+
+/* Regular Pill */
+.sharedPill-regular.sharedPill-slate {
+  border: 1px solid var(--pill-regular-border, #d0d5da);
+  background: var(--pill-regular-bg, #dddddd2a);
+  color: var(--pill-regular-color, #334155);
+}
+
+/* Clear Pill */
+.sharedPill-clear.sharedPill-slate {
+  border: 1px solid var(--pill-clear-border, #d0d5da);
+  background: var(--pill-clear-bg, #fffefe);
+  color: var(--pill-clear-color, #334155);
+}
+
+/* Metadato compacto dentro de filas y selectores (entidades, relaciones y atributos). */
+.sharedPill-item.sharedPill-slate {
+  border: 1px solid var(--border-soft, #e2e8f0);
+  background: #fff;
+  color: var(--text-primary-color, #0f172a);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+}
+
+.selector-item-row--selected .sharedPill-item.sharedPill-slate {
+  border-color: var(--selector-item-selected-pill-border, var(--border-color));
+  background: var(--selector-item-selected-pill-bg, var(--border-soft));
+  color: var(--selector-item-primary-pill-color, var(--text-primary-color));
+  box-shadow: none;
+}
+
+.selector-item-row--selected .sharedPill-muted.sharedPill-slate {
+  border-color: transparent;
+  background: var(--selector-item-selected-status-pill-bg, var(--pill-muted-bg));
+  box-shadow: none;
+}
+
+.selector-item-row[data-disabled="true"] .sharedPill-item.sharedPill-slate {
+  border-color: transparent;
+  background: var(--pill-muted-bg, rgba(221, 221, 221, 0.16));
+  box-shadow: none;
+  opacity: 0.6;
+}
+
+/* Muted Pill */
+.sharedPill-muted.sharedPill-slate {
+  border: 1px solid var(--pill-muted-border, transparent);
+  background: var(--pill-muted-bg, #dddddd2a);
+  color: var(--pill-muted-color, #334155);
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+/* .group:hover .sharedPill-muted.sharedPill-slate,
+.sharedPill-muted.sharedPill-slate:hover {
+  border-color: transparent;
+  background: #ebebee79;
+  color: var(--pill-muted-color, #334155);
+} */
+
+/* Bordered Pill (Fondo slate atenuado con borde semántico sutil) */
+.sharedPill-bordered.sharedPill-slate {
+  border: 1px solid var(--border-soft, #e2e8f0);
+  background: var(--pill-muted-bg, #dddddd2a);
+  color: var(--pill-muted-color, #334155);
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.group:hover .sharedPill-bordered.sharedPill-slate,
+.sharedPill-bordered.sharedPill-slate:hover {
+  border-color: var(--border-color, #cbd5e1);
+  background: #ebebee;
+  color: var(--pill-muted-color, #334155);
+}
+
+/* Ghost Pill */
+.sharedPill-ghost {
+  border: 1px solid transparent;
+  background: transparent;
+  cursor: pointer;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.sharedPill-ghost:hover {
+  background-color: var(--background-muted);
+  border-color: var(--background-muted);
+}
+
+.sharedPill-transparent {
+  background: transparent;
+  border: 1px solid var(--border-color);
+}
+
+.sharedPill-transparent:hover {
+  background-color: var(--background-muted);
+  border-color: var(--border-color);
+}
+
+.sharedPill-ghost.sharedPill-slate {
+  border-color: transparent;
+  background: transparent;
+  color: var(--text-secondary-color, #475569);
+}
+
+.sharedPill-ghost.sharedPill-slate:hover {
+  border-color: var(--background-muted);
+  background-color: var(--background-muted);
+  color: var(--text-primary-color, #0f172a);
+}
+
+.sharedPill-ghost.sharedPill-rose {
+  border-color: transparent;
+  background: transparent;
+  color: #be123c;
+}
+
+.sharedPill-ghost.sharedPill-rose:hover {
+  border-color: var(--background-muted);
+  background-color: var(--background-muted);
+  color: #be123c;
+}
+
+.sharedPill-ghost.sharedPill-emerald {
+  border-color: transparent;
+  background: transparent;
+  color: #047857;
+}
+
+.sharedPill-ghost.sharedPill-emerald:hover {
+  border-color: var(--background-muted);
+  background-color: var(--background-muted);
+  color: #047857;
+}
+
+.sharedPill-ghost.sharedPill-blue {
+  border-color: transparent;
+  background: transparent;
+  color: #1d4ed8;
+}
+
+.sharedPill-ghost.sharedPill-blue:hover {
+  border-color: var(--background-muted);
+  background-color: var(--background-muted);
+  color: #1d4ed8;
+}
+
+.sharedPill-ghost.sharedPill-amber {
+  border-color: transparent;
+  background: transparent;
+  color: #b45309;
+}
+
+.sharedPill-ghost.sharedPill-amber:hover {
+  background-color: var(--background-muted);
+  color: #b45309;
+}
+
+.sharedPill-ghost.sharedPill-purple {
+  border-color: transparent;
+  background: transparent;
+  color: #7e22ce;
+}
+
+.sharedPill-ghost.sharedPill-purple:hover {
+  border-color: var(--background-muted);
+  background-color: var(--background-muted);
+  color: #7e22ce;
+}
+
+.sharedPill-slate {
+  background: var(--pill-muted-bg, #dddddd2a);
+  color: var(--pill-muted-color, #334155);
+}
+
+.sharedPill-emerald {
+  border-color: #ecfdf5;
+  color: #047857;
+  background: #ecfdf5;
+}
+
+.dark .sharedPill-emerald {
+  border-color: rgba(6, 78, 59, 0.3);
+  color: #34d399;
+  background: rgba(6, 78, 59, 0.3);
+}
+
+.sharedPill-amber {
+  border-color: #fff8da;
+  color: #df7a2d;
+  background: #fff8da;
+}
+
+.dark .sharedPill-amber {
+  border-color: rgba(120, 53, 15, 0.3);
+  color: #fbbf24;
+  background: rgba(120, 53, 15, 0.3);
+}
+
+.sharedPill-rose {
+  border-color: #fff1f2;
+  color: #be123c;
+  background: #fff1f2;
+}
+
+.dark .sharedPill-rose {
+  border-color: rgba(136, 19, 55, 0.3);
+  color: #fb7185;
+  background: rgba(136, 19, 55, 0.3);
+}
+
+.sharedPill-blue {
+  border-color: #ecf4fe;
+  color: #19388c;
+  background: #ecf4fe;
+}
+
+.dark .sharedPill-blue {
+  border-color: rgba(30, 58, 138, 0.3);
+  color: #60a5fa;
+  background: rgba(30, 58, 138, 0.3);
+}
+
+.sharedPill-purple {
+  border-color: #faf5ff;
+  color: #7e22ce;
+  background: #faf5ff;
+}
+
+.dark .sharedPill-purple {
+  border-color: rgba(88, 28, 135, 0.3);
+  color: #c084fc;
+  background: rgba(88, 28, 135, 0.3);
+}
+
+.sharedPillIcon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  margin-right: 4.5px;
+  line-height: 1;
+}
+
+.sharedPillGlow {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  display: block;
+}
+
+/* Máximo dos líneas por tarea; la descripción completa permanece en el tooltip y nombre accesible. */
+.governedTaskPillTrigger {
+  width: fit-content;
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+button.governedTaskPillTrigger {
+  justify-content: flex-start !important;
+  text-align: left;
+}
+
+.sharedPill.governedTaskPill {
+  flex: 0 1 auto;
+  width: fit-content;
+  justify-content: flex-start !important;
+  text-align: left;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  height: auto;
+  line-height: 1.35;
+}
+
+.governedTaskPillLabel {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.governedTaskPillLabelStack {
+  display: block;
+}
+
+.governedTaskPillLine {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+
+.truncatePillTrigger {
+  display: inline-flex;
+  flex: 0 1 auto;
+  width: fit-content;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.sharedPill.truncatePill {
+  flex: 0 1 auto;
+  width: fit-content;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.truncatePillLabel {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.governedTaskPillTrigger:focus-visible {
+  outline: none;
+}
+
+.governedTaskPillTrigger:focus-visible .governedTaskPill {
+  background: var(--background-muted);
+}

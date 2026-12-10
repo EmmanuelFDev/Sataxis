@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SATAxis.Sap.Contracts\SATAxis.Sap.Contracts.csproj" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net48" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="sapnco">
+      <HintPath>$(SapNcoDirectory)\sapnco.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="sapnco_utils">
+      <HintPath>$(SapNcoDirectory)\sapnco_utils.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+  <Target Name="ValidateSapNcoPackage" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="'$(SapNcoDirectory)' == '' Or !Exists('$(SapNcoDirectory)\sapnco.dll') Or !Exists('$(SapNcoDirectory)\sapnco_utils.dll')"
+           Text="Indique SapNcoDirectory con el paquete oficial SAP NCo x64 para .NET Framework. Las DLL no se descargan ni se redistribuyen con SATAxis." />
+  </Target>
+</Project>

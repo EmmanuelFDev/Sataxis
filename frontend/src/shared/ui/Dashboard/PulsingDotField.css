@@ -1,0 +1,30 @@
+.dot-field-blob {
+  animation-name: dot-field-breathe;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  /* la posicion del mask ya viene fija por elemento (centro del blob),
+     esto solo mueve un poco alrededor de ese centro para que no sea
+     un pulso 100% estatico */
+  animation-timeline: auto;
+}
+
+@keyframes dot-field-breathe {
+  0%,
+  100% {
+    opacity: 0.1;
+    -webkit-mask-size: 100% 100%;
+    mask-size: 100% 100%;
+  }
+  50% {
+    opacity: 0.9;
+    -webkit-mask-size: 112% 112%;
+    mask-size: 112% 112%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dot-field-blob {
+    animation: none !important;
+    opacity: 0.5 !important;
+  }
+}

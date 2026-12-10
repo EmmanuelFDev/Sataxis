@@ -1,0 +1,29 @@
+.notification-card.notification-card {
+  min-width: 0;
+  overflow: visible;
+  border-radius: 0.75rem;
+  background-color: #fff !important;
+  transition: background-color 150ms ease, box-shadow 150ms ease;
+}
+
+.notification-card.notification-card:hover {
+  background-color: #f7f7f8 !important;
+}
+
+.notification-card.notification-card--selected,
+.notification-card.notification-card--selected:hover {
+  background-color: color-mix(in srgb, var(--background-muted) 68%, var(--background-color)) !important;
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--primary-color) 22%, var(--border-soft));
+}
+
+.notification-card-content:focus-visible {
+  box-shadow: 0 0 0 2px rgb(59 130 246 / 18%);
+}
+
+.notification-history .MuiDataGrid-row.notification-history--unread .MuiDataGrid-cell {
+  background: var(--background-muted);
+}
+
+.notification-history .MuiDataGrid-cell:not([data-field="__check__"]):not([data-field="actions"]) {
+  cursor: pointer;
+}

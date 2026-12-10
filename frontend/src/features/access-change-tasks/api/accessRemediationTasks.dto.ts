@@ -1,0 +1,225 @@
+import type { ApprovalCycleHistory } from '@/shared/governed-operations/approvalFlow';
+import type { ApprovalFlow } from '@/shared/governed-operations/approvalFlow';
+import type { GovernedOperationSummary } from '@/shared/governed-operations/governedOperationSchema';
+import type { ChangeReviewContext } from '@/shared/governed-operations/changeReview';
+import type { EntityId } from '@/shared/entityId';
+import type { WorkerDispatchDecisionDto } from './accessChangeTasks.dto';
+
+export interface AccessRemediationApprovalOperationalRowDto {
+  approverSysUserId?: EntityId;
+  ApproverSysUserId?: EntityId;
+  approver?: string;
+  approverPersonName?: string | null;
+  approverAccountDisplayName?: string | null;
+  Approver?: string;
+  comment?: string;
+  Comment?: string;
+  approvedAt?: string;
+  ApprovedAt?: string;
+}
+
+export interface AccessRemediationObservationSummaryDto {
+  executionQueueItemId?: EntityId;
+  ExecutionQueueItemId?: EntityId;
+  status?: string;
+  Status?: string;
+  startedAt?: string | null;
+  StartedAt?: string | null;
+  finishedAt?: string | null;
+  FinishedAt?: string | null;
+  resultJson?: string;
+  ResultJson?: string;
+  errorMessage?: string;
+  ErrorMessage?: string;
+}
+
+export interface AccessRemediationOperationalRowDto {
+  administrativeClosure?: import('@/features/worker-operations/api/workerOperations.dto').AdministrativeClosureInfo | null;
+  synchronizationPrerequisites?: import('@/shared/governed-operations/accessSynchronizationPrerequisite').AccessSynchronizationPrerequisite[];
+  rowVersion?: string;
+  canSupplyOperationReason?: boolean;
+  operationReasonInitiator?: string | null;
+  operationReasonAuthor?: string | null;
+  operationReasonContext?: { origin: string; initiatorKind: string; initiatorUserId: string | null;
+    authorKind: string; authorUserId: string | null; originTaskId: string | null; required: boolean } | null;
+  pendingOperations?: GovernedOperationSummary[];
+  actionCapabilities?: import('../domain/accessRemediationTask.types').AccessRemediationActionCapabilities | null;
+  changeContext?: ChangeReviewContext | null;
+  approvalFlow?: ApprovalFlow | null;
+  previousApprovalCycles?: ApprovalCycleHistory[];
+  canDecideApproval?: boolean;
+  operationLabel?: string;
+  OperationLabel?: string;
+  id?: EntityId;
+  Id?: EntityId;
+  taskNumber?: string;
+  TaskNumber?: string;
+  remediationType?: string;
+  RemediationType?: string;
+  status?: string;
+  Status?: string;
+  recommendedAction?: string;
+  RecommendedAction?: string;
+  certificationCampaignId?: EntityId | null;
+  CertificationCampaignId?: EntityId | null;
+  campaignName?: string;
+  CampaignName?: string;
+  certificationCampaignRunId?: EntityId | null;
+  CertificationCampaignRunId?: EntityId | null;
+  runNumber?: string;
+  RunNumber?: string;
+  certificationItemId?: EntityId | null;
+  CertificationItemId?: EntityId | null;
+  accessDeviationId?: EntityId | null;
+  AccessDeviationId?: EntityId | null;
+  personId?: EntityId | null;
+  PersonId?: EntityId | null;
+  person?: string;
+  Person?: string;
+  accountId?: EntityId | null;
+  AccountId?: EntityId | null;
+  account?: string;
+  Account?: string;
+  businessApplicationId?: EntityId | null;
+  BusinessApplicationId?: EntityId | null;
+  application?: string;
+  Application?: string;
+  technicalRoleId?: EntityId | null;
+  TechnicalRoleId?: EntityId | null;
+  role?: string;
+  Role?: string;
+  technicalPermissionId?: EntityId | null;
+  TechnicalPermissionId?: EntityId | null;
+  technicalPermission?: string;
+  TechnicalPermission?: string;
+  severity?: string;
+  Severity?: string;
+  criticality?: string;
+  Criticality?: string;
+  createdAt?: string;
+  CreatedAt?: string;
+  dueDate?: string | null;
+  DueDate?: string | null;
+  executedAt?: string | null;
+  ExecutedAt?: string | null;
+  verifiedAt?: string | null;
+  VerifiedAt?: string | null;
+  resultSummary?: string;
+  ResultSummary?: string;
+  evidenceReference?: string;
+  EvidenceReference?: string;
+  comment?: string;
+  Comment?: string;
+  errorMessage?: string;
+  ErrorMessage?: string;
+  isAutomatic?: boolean;
+  IsAutomatic?: boolean;
+  isDryRunOnly?: boolean;
+  IsDryRunOnly?: boolean;
+  requiredApprovalCount?: number;
+  RequiredApprovalCount?: number;
+  approvalCount?: number;
+  ApprovalCount?: number;
+  responsibleSysUserId?: EntityId | null;
+  ResponsibleSysUserId?: EntityId | null;
+  responsibleSysUser?: string;
+  responsiblePersonName?: string | null;
+  responsibleAccountDisplayName?: string | null;
+  ResponsibleSysUser?: string;
+  effectiveGovernancePolicyName?: string;
+  EffectiveGovernancePolicyName?: string;
+  requiresJustification?: boolean;
+  RequiresJustification?: boolean;
+  justification?: string;
+  Justification?: string;
+  requiresEvidence?: boolean;
+  RequiresEvidence?: boolean;
+  executionQueueItemId?: EntityId | null;
+  ExecutionQueueItemId?: EntityId | null;
+  executionQueueStatus?: string;
+  ExecutionQueueStatus?: string;
+  executionProgressPercent?: number;
+  ExecutionProgressPercent?: number;
+  executionProgressMessage?: string;
+  ExecutionProgressMessage?: string;
+  executionErrorMessage?: string;
+  ExecutionErrorMessage?: string;
+  workerDispatch?: WorkerDispatchDecisionDto | null;
+  WorkerDispatch?: WorkerDispatchDecisionDto | null;
+  approvals?: AccessRemediationApprovalOperationalRowDto[];
+  Approvals?: AccessRemediationApprovalOperationalRowDto[];
+  retryBlockReason?: string | null;
+  RetryBlockReason?: string | null;
+  queueBlockReason?: string | null;
+  QueueBlockReason?: string | null;
+  canObserve?: boolean;
+  canResolveManualFailure?: boolean;
+  CanObserve?: boolean;
+  observation?: AccessRemediationObservationSummaryDto | null;
+  Observation?: AccessRemediationObservationSummaryDto | null;
+  sapRecovery?: { attemptId: EntityId; resolvedAt: string | null } | null;
+}
+
+export interface AccessRemediationOperationalTotalsDto {
+  persons?: number;
+  Persons?: number;
+  pending?: number;
+  Pending?: number;
+  approved?: number;
+  Approved?: number;
+  scheduled?: number;
+  Scheduled?: number;
+  failed?: number;
+  Failed?: number;
+  verified?: number;
+  Verified?: number;
+}
+
+export interface AccessRemediationOperationalPageDto {
+  items?: AccessRemediationOperationalRowDto[];
+  Items?: AccessRemediationOperationalRowDto[];
+  total?: number;
+  Total?: number;
+  page?: number;
+  Page?: number;
+  pageSize?: number;
+  PageSize?: number;
+  totals?: AccessRemediationOperationalTotalsDto;
+  Totals?: AccessRemediationOperationalTotalsDto;
+}
+
+export interface AccessRemediationEventDto {
+  operationReason?: string | null;
+  operationReasonOrigin?: string | null;
+  operationReasonAuthor?: string | null;
+  operationReasonInitiator?: string | null;
+  operationReasonAuthorPersonName?: string | null;
+  operationReasonInitiatorPersonName?: string | null;
+  operationReasonAuthorAccountDisplayName?: string | null;
+  operationReasonInitiatorAccountDisplayName?: string | null;
+  id?: number | string;
+  Id?: number | string;
+  timestamp?: string;
+  Timestamp?: string;
+  action?: string;
+  Action?: string;
+  actor?: string;
+  actorPersonName?: string | null;
+  actorAccountDisplayName?: string | null;
+  Actor?: string;
+  details?: string;
+  Details?: string;
+  result?: string;
+  Result?: string;
+  eventCode?: string;
+  EventCode?: string;
+}
+
+export interface BulkQueueResultDto {
+  queuedCount?: number;
+  QueuedCount?: number;
+  skippedCount?: number;
+  SkippedCount?: number;
+  failedCount?: number;
+  FailedCount?: number;
+}

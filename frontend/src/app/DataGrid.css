@@ -1,0 +1,1251 @@
+/* ==========================================================================
+   MUI DataGrid Styles (Copiado de src/styles/index.css)
+   Nota: El archivo original src/styles/index.css se mantiene intacto.
+   ========================================================================== */
+
+:root,
+.MuiDataGrid-root,
+[class*="MuiDataGrid"] {
+  --DataGrid-t-typography-font-family-base: "Inter Variable", "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", "Linear Thai", sans-serif !important;
+  font-family: "Inter Variable", "Inter", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", "Linear Thai", sans-serif !important;
+}
+
+/* --- Variables Root / Temas --- */
+:root {
+  --text-primary-color: #0f172a;
+  --text-secondary-color: lch(39.176% 1.25 282 / 1) !important;
+  --text-subtitle-color: #2b2b2b;
+
+  /*   --text-secondary-color: #667085;
+ */
+  --table-header-color: lch(39.176% 1.25 282 / 1);
+  --text-placeholder-color: #94a3b8;
+  --background-color: #f9f9fa;
+  --table-border-color: var(--background-color);
+  --table-background-color: transparent !important;
+  --datagrid-header-bg: var(--background-color);
+  --datagrid-padding-x: 10px;
+  --border-color: #d1d0d0a8;
+  --border-soft: rgba(228, 228, 228, 0.63);
+  --input-border-soft: rgba(218, 218, 218, 0.566);
+
+  /*   --border-soft: rgba(240, 241, 240, 1);
+ */
+  /*   --border-soft: lch(95.15% 0.01 296.81 / 0.797);
+ */
+  --background-muted: rgba(238, 238, 238, 0.522);
+  /* 
+    --background-muted: rgb(238, 238, 238);
+ */
+
+  --item-selected-bg: rgba(221, 221, 221, 0.353);
+  --item-selected-hover: rgba(238, 238, 238, 0.664);
+  --item-selected-soft: rgba(233, 229, 229, 0.158);
+
+  /* === Batch Selection Variables === */
+  --item-batch-selected-bg: #f0f1fb;
+  --item-batch-selected-hover: #e9ebf8;
+  --item-batch-selected-border: #dfe2f5;
+  --item-batch-selected-radius: 8px;
+
+  /* === Selector Item (List / Dual List) Selection Variables === */
+  --selector-item-selected-bg: var(--background-muted);
+  --selector-item-selected-border: #b5b2b2a8;
+  --selector-item-selected-hover-bg: var(--background-muted);
+  --selector-item-selected-hover-border: var(--border-color);
+  --selector-item-selected-pill-bg: rgba(221, 221, 221, 0.34);
+  --selector-item-selected-pill-border: var(--border-soft);
+  --selector-item-selected-status-pill-bg: rgba(221, 221, 221, 0.28);
+  --selector-item-primary-pill-bg: var(--selector-item-selected-pill-bg);
+  --selector-item-primary-pill-border: var(--selector-item-selected-pill-border);
+  --selector-item-primary-pill-color: var(--text-primary-color);
+
+  --person-assignment-pending-bg: #ffffff;
+  --person-assignment-pending-border: #e2e8f0;
+  --person-assignment-pending-hover-bg: #fafafa;
+  --person-assignment-pending-hover-border: #cbd5e1;
+
+  --person-assignment-pending-pill-bg: #dddbdb5d;
+  --person-assignment-pending-pill-border: transparent;
+  --person-assignment-pending-pill-color: #7a7979;
+
+  /* violeta
+  --selector-item-selected-bg: #e7e8f4;
+  --selector-item-selected-border: rgba(181, 182, 253, 0.85);
+  --selector-item-selected-hover-bg: #e7e8f4;
+  --selector-item-selected-hover-border: rgba(167, 139, 250, 0.95); */
+  /* === Pill Design Tokens === */
+  --pill-regular-border: #d0d5da;
+  --pill-regular-bg: #dddddd2a;
+  --pill-regular-color: #334155;
+
+  --pill-clear-border: #d0d5da;
+  --pill-clear-bg: #fffefe;
+  --pill-clear-color: #334155;
+
+  --pill-muted-border: transparent;
+  --pill-muted-bg: #dddddd2a;
+  --pill-muted-color: #334155;
+  --pill-muted-hover-border: transparent;
+  --pill-muted-hover-bg: #d8d8d85c;
+  --pill-muted-hover-light: #efeded2e;
+  --pill-muted-selected-bg: var(--pill-muted-hover-bg);
+
+  --pill-ghost-border: transparent;
+  --pill-ghost-bg: transparent;
+  --pill-ghost-color: #334155;
+  --pill-ghost-hover-border: transparent;
+  --pill-ghost-hover-bg: #dddddd2a;
+  --pill-ghost-selected-bg: transparent;
+
+  --pill-hover-bg: #d8d8d8b9;
+  --input-focus-border: #b9b9b963;
+  --search-focus-border: var(--input-focus-border);
+  /*   --item-selected-bg: lch(92.95% 1.25 255.96 / 0.604) !important;
+ */
+  --x-popover-background: #ffffff;
+  --border: 214.3 31.8% 91.4%;
+  --muted: 210 40% 96.1%;
+  --color-opacity: 0.1;
+  --height: auto;
+  --width: auto;
+  --input-field-bg: #ffffff;
+  --hover-item-bg: #dadadaaf;
+
+  /* === DataTable Group Separator Palette === */
+  --data-table-group-bg-default: #f1f2f3;
+  --data-table-group-bg-success: #eff5f2;
+  --data-table-group-bg-warning: #f7f4ed;
+  --data-table-group-bg-info: #f0f3f8;
+  --data-table-group-bg-danger: #f8f0f1;
+  --data-table-group-bg-pending-verification: #f3f2f6;
+
+  /* 
+     * ====================
+     * COLOR OF LINE SVG DASHBOARD
+     * ==================== 
+     */
+  --line-1: #9e9a9a80;
+  ;
+  --line-2: #3E3E44;
+  ;
+  --line-3: #9c9da0;
+  ;
+  /* 
+     * ====================
+     * COLOR OF LINE SVG ICONS
+     * ==================== 
+     */
+
+  --empty-img-1: #AEB8C2;
+  /* detalles oscuros */
+  --empty-img-2: rgb(65, 65, 65);
+  /* papel */
+  --empty-img-3: #AEB8C2;
+  /* color principal del SVG */
+  --empty-img-4: #AEB8C2;
+  /* detalles secundarios */
+  --empty-img-5: #cccccc;
+  /* sombra/ellipse */
+
+}
+
+.dark {
+  --data-table-group-bg-default: rgb(39 39 42);
+  --data-table-group-bg-success: #132724;
+  --data-table-group-bg-warning: #251914;
+  --data-table-group-bg-info: #181c2b;
+  --data-table-group-bg-danger: #27131a;
+  --data-table-group-bg-pending-verification: #20142c;
+}
+
+.data-table-group-bg-default {
+  background-color: var(--data-table-group-bg-default);
+}
+
+.data-table-group-bg-success {
+  background-color: var(--data-table-group-bg-success);
+}
+
+.data-table-group-bg-warning {
+  background-color: var(--data-table-group-bg-warning);
+}
+
+.data-table-group-bg-info {
+  background-color: var(--data-table-group-bg-info);
+}
+
+.data-table-group-bg-danger {
+  background-color: var(--data-table-group-bg-danger);
+}
+
+.data-table-group-bg-pending-verification {
+  background-color: var(--data-table-group-bg-pending-verification);
+}
+
+.MuiDataGrid-root .MuiDataGrid-row:not(.splitLayout-row--batch-selected):hover {
+  background-color: var(--item-selected-hover) !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row .data-table-pinned-cell {
+  background: var(--background-color) !important;
+}
+
+.MuiDataGrid-root.data-table-horizontal-viewport {
+  background: var(--background-color) !important;
+}
+
+.MuiDataGrid-root.data-table-horizontal-viewport:has(.data-table-horizontal-scroll-region:hover):not(:has(.data-table-pinned-header:hover, .data-table-pinned-cell:hover)) .data-table-horizontal-scrollbar [role="scrollbar"] {
+  opacity: 1;
+}
+
+html.data-table-middle-auto-scroll-active,
+html.data-table-middle-auto-scroll-active * {
+  cursor: ew-resize !important;
+}
+
+.MuiDataGrid-root.data-table-horizontal-viewport .MuiDataGrid-row,
+.MuiDataGrid-root.data-table-horizontal-viewport .data-table-pinned-cell {
+  transition: none !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row:not(.splitLayout-row--batch-selected):hover .data-table-pinned-cell {
+  background:
+    linear-gradient(var(--item-selected-hover), var(--item-selected-hover)),
+    var(--background-color) !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row.splitLayout-row--selected .data-table-pinned-cell,
+.MuiDataGrid-root .MuiDataGrid-row.Mui-selected .data-table-pinned-cell {
+  background:
+    linear-gradient(var(--item-selected-bg), var(--item-selected-bg)),
+    var(--background-color) !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row.splitLayout-row--batch-selected .data-table-pinned-cell {
+  background: var(--item-batch-selected-bg) !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row.splitLayout-row--batch-selected:hover .data-table-pinned-cell {
+  background: var(--item-batch-selected-hover) !important;
+}
+
+.MuiDataGrid-root .data-table-pinned-header {
+  background: var(--datagrid-header-bg) !important;
+  overflow: visible !important;
+}
+
+.MuiDataGrid-root .data-table-horizontal-shadow {
+  position: absolute;
+  inset-block: 0;
+  z-index: 80;
+  width: 1px;
+  background: var(--border-soft);
+  pointer-events: none;
+}
+
+.MuiDataGrid-root .data-table-horizontal-shadow-left {
+  box-shadow: 8px 0 14px -8px color-mix(in srgb, var(--text-primary-color) 24%, transparent);
+}
+
+.MuiDataGrid-root .data-table-horizontal-shadow-right {
+  box-shadow: -8px 0 14px -8px color-mix(in srgb, var(--text-primary-color) 24%, transparent);
+}
+
+.MuiDataGrid-root .MuiDataGrid-row.splitLayout-row--batch-selected:hover {
+  background-color: var(--item-batch-selected-hover) !important;
+}
+
+.selectedItem:hover {
+  background-color: var(--item-selected-soft) !important;
+}
+
+/* ── SplitLayout: fila seleccionada para detalle ── */
+.MuiDataGrid-root .MuiDataGrid-row.splitLayout-row--selected:not(.splitLayout-row--batch-selected),
+.splitLayout-row--selected:not(.splitLayout-row--batch-selected) {
+  background-color: var(--item-selected-bg) !important;
+}
+
+.splitLayout-row--selected .MuiDataGrid-cell {
+  border-color: transparent !important;
+}
+
+/* ── Checkbox de selección múltiple: oculto por defecto, visible en hover de fila o seleccionado ── */
+.MuiDataGrid-row:not(.splitLayout-row--batch-selected):not(:hover) .selection-checkbox-container button:not([data-state="checked"]):not([data-state="indeterminate"]),
+.recursive-flex-table-row:not(.splitLayout-row--batch-selected):not(:hover) .selection-checkbox-container button:not([data-state="checked"]):not([data-state="indeterminate"]) {
+  opacity: 0 !important;
+}
+
+.MuiDataGrid-row:hover .selection-checkbox-container button,
+.recursive-flex-table-row:hover .selection-checkbox-container button {
+  opacity: 1 !important;
+}
+
+.selection-checkbox-container button[data-state="checked"],
+.selection-checkbox-container button[data-state="indeterminate"] {
+  opacity: 1 !important;
+}
+
+/* ── Al estar la fila seleccionada, las pills adoptan su respectivo estado seleccionado ── */
+.MuiDataGrid-row.splitLayout-row--selected .sharedPill-muted,
+.MuiDataGrid-row.Mui-selected .sharedPill-muted {
+  border-color: transparent !important;
+  background-color: var(--pill-muted-selected-bg, #d8d8d8b9) !important;
+}
+
+.MuiDataGrid-row.splitLayout-row--selected .sharedPill-ghost,
+.MuiDataGrid-row.Mui-selected .sharedPill-ghost {
+  border-color: transparent !important;
+  background-color: var(--pill-ghost-selected-bg, transparent) !important;
+}
+
+.text-secondary-color {
+  color: var(--text-secondary-color) !important;
+}
+
+.text-primary-color {
+  color: var(--text-primary-color) !important;
+}
+
+.text-subtitle-color {
+  color: var(--text-subtitle-color) !important;
+}
+
+.text-primary-color-hover:hover {
+  color: var(--text-primary-color) !important;
+}
+
+.text-placeholder-color {
+  color: var(--text-placeholder-color) !important;
+}
+
+.bg-main-container {
+  background: var(--background-color) !important;
+}
+
+input,
+textarea,
+select {
+  padding: .8rem .95rem;
+  border-radius: 16px;
+  border-color: var(--input-border-soft);
+}
+
+.bg-muted {
+  background-color: var(--muted, #f4f4f5) !important
+}
+
+.MuiDataGrid-overlay {
+  background-color: var(--background-color) !important;
+}
+
+/* Ocultar la barra de carga azul por defecto de MUI DataGrid (LinearProgress) */
+.MuiDataGrid-loadingOverlay,
+.MuiDataGrid-progressContainer,
+.MuiLinearProgress-root,
+.MuiLinearProgress-bar {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+
+.MuiDataGrid-columnHeaders {
+  /*   border-top: 1px solid var(--table-border-color) !important;
+ */
+  /*   border-bottom: 1px solid var(--table-border-color) !important;
+ */
+  font-weight: 600;
+}
+
+.TableWrap {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0px !important;
+}
+
+.pillFilterOption {
+  padding: 5px 15px;
+  min-height: 25px;
+  max-height: 25px;
+  border: 1px solid #ececed;
+  border-radius: 999px;
+  background: var(--input-field-bg, #ffffff);
+  color: var(--text-secondary-color, #64748b);
+  font-size: 12px;
+  font-weight: 450;
+  cursor: pointer;
+  box-shadow: 0px 3px 6px -2px lch(0% 0 0 / 0.02), 0px 1px 1px lch(0% 0 0 / 0.04);
+  transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.pillFilterOption:hover {
+  background: var(--hover-item-bg, #ececed);
+  color: var(--text-primary-color, #0f172a);
+}
+
+.pillFilterOption.isSelected {
+  background: #ececed !important;
+  color: var(--text-primary-color, #0f172a);
+}
+
+.pillFilterOption.isSelected:hover {
+  background: #e1e1e1cc !important;
+}
+
+/* --- Bloque 1: Estilos de DataGrid (líneas 558 - 811 de index.css) --- */
+
+.MuiDataGrid-overlay,
+.MuiDataGrid-virtualScroller:has(.MuiDataGrid-overlay),
+.MuiDataGrid-virtualScroller:has(.MuiCircularProgress-svg) {
+  overflow-y: hidden !important;
+  overflow-x: hidden !important;
+  border-bottom: 0px !important;
+}
+
+/* .MuiDataGrid-virtualScroller
+{
+  overflow-y:hidden !important;
+  overflow-x:hidden !important;
+} */
+
+.MuiDataGrid-root .MuiDataGrid-row {
+  border-radius: 10px;
+}
+
+.MuiDataGrid-row,
+.MuiDataGrid-cell {
+  border-color: transparent !important;
+  border-bottom: 0px solid transparent !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row.Mui-selected {
+  color: var(--text-primary-color) !important;
+  padding: 10px;
+}
+
+
+
+.MuiDataGrid-cell:focus-within {
+  outline: none !important;
+}
+
+.MuiDataGrid-scrollbarFiller {
+  outline: none !important;
+  border-bottom: 0px !important;
+  background-color: transparent !important;
+}
+
+.css-khgu7p-MuiDataGrid-root .MuiDataGrid-row--borderBottom .MuiDataGrid-columnHeader,
+.css-khgu7p-MuiDataGrid-root .MuiDataGrid-row--borderBottom .MuiDataGrid-filler,
+.css-khgu7p-MuiDataGrid-root .MuiDataGrid-row--borderBottom .MuiDataGrid-scrollbarFiller {
+  border-bottom: none !important;
+}
+
+.MuiDataGrid-row--borderBottom .MuiDataGrid-scrollbarFiller {
+  outline: none !important;
+  border-bottom: 0px !important;
+  background-color: transparent !important;
+}
+
+.MuiDataGrid-cell:focus-within {
+  outline: none !important;
+  border-top: none !important;
+}
+
+.MuiDataGrid-cell:focus {
+  outline: none !important;
+}
+
+.MuiDataGrid-columnHeader {
+  outline: none !important;
+}
+
+
+
+
+
+.MuiDataGrid-columnHeaderTitleContainer {
+  background-color: transparent !important;
+  display: flex !important;
+  align-items: center !important;
+}
+
+.MuiDataGrid-overlayWrapperInner {
+  overflow-y: hidden !important;
+  overflow-x: hidden !important;
+}
+
+.MuiDataGrid-root {
+  background-color: transparent !important;
+  color: var(--text-primary-color) !important;
+  border-color: transparent !important;
+}
+
+
+
+.css-5kysay-MuiDataGrid-root .MuiDataGrid-container--top [role=row],
+.css-5kysay-MuiDataGrid-root .MuiDataGrid-container--bottom [role=row] {
+  backdrop-filter: blur(12px);
+}
+
+.MuiDataGrid-main {
+  background-color: var(--table-background-color) !important;
+}
+
+.table-background-color {
+  background-color: var(--table-background-color) !important;
+}
+
+
+.MuiDataGrid-footerContainer {
+  /*  background-color: var(--datagrid-header-bg) !important; */
+  border-top: 1px solid var(--border-color) !important;
+}
+
+.MuiDataGrid-root {
+  min-height: 100%;
+}
+
+.MuiDataGrid-root {
+  filter: blur(0px) !important;
+  border-radius: 0px !important;
+  background-color: transparent;
+}
+
+/* .MuiDataGrid-withBorderColor .MuiDataGrid-columnHeaders {
+  border-top: 1px solid;
+} */
+
+.MuiDataGrid-columnHeader,
+.MuiDataGrid-cell {
+  align-items: center !important;
+  padding: 0 var(--datagrid-padding-x);
+  -webkit-flex: 0 0 auto;
+  -ms-flex: 0 0 auto;
+  flex: 0 0 auto;
+  font-weight: 400;
+  font-size: small;
+  height: var(--height);
+  width: var(--width);
+  line-height: calc(var(--height) - 1px);
+  box-sizing: border-box;
+  border-top: none !important;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.MuiDataGrid-columnHeaders .MuiDataGrid-withBorderColor {
+  padding: 0 var(--datagrid-padding-x) !important;
+  position: relative !important;
+}
+
+.MuiDataGrid-row {
+  position: relative !important;
+  padding: 0 var(--datagrid-padding-x) !important;
+  cursor: default !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeader,
+.MuiDataGrid-root .MuiDataGrid-cell {
+  padding: 0 var(--datagrid-padding-x) !important;
+  cursor: default !important;
+}
+
+.MuiDataGrid-columnHeaders {
+  padding: 0 0px !important;
+
+}
+
+.MuiDataGrid-root .MuiDataGrid-row {
+  padding: 0 0px !important;
+  cursor: default !important;
+}
+
+
+
+/* RecursiveFlexTable rows and headers must always have 0 padding for strict grid alignment */
+/* .MuiDataGrid-root .MuiDataGrid-row.recursive-flex-table-row,
+.MuiDataGrid-root .MuiDataGrid-columnHeaders.recursive-flex-table-header {
+  padding: 0 !important;
+} */
+
+.MuiDataGrid-footerContainer {
+  border: 0 px transparent !important;
+  border-color: transparent !important;
+}
+
+
+.MuiDataGrid-columnHeaderTitle {
+  outline: none !important;
+  font-weight: 600 !important;
+  color: lch(21.31% 1.35 290.51) !important;
+  text-decoration: none !important;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  font-weight: 450 !important;
+}
+
+.MuiDataGrid-cell--textLeft {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: default;
+  padding: 0;
+  text-align: left;
+  font-weight: 450;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--text-secondary-color) !important;
+  text-decoration: none !important;
+}
+
+.MuiDataGrid-cell--textCenter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: default;
+  padding: 0;
+  text-align: center;
+  font-weight: 450;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: var(--text-secondary-color) !important;
+  text-decoration: none !important;
+}
+
+/* La tabla de cambios necesita la altura que MUI calcula para sus filas. */
+.MuiDataGrid-root:not(.governed-change-grid) .MuiDataGrid-contentFiller {
+  height: 0px !important;
+}
+
+/* La comparación de cambios se integra al detalle sin una superficie de cabecera adicional. */
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeaders,
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeaderRow,
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-topContainer,
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-topContainer .MuiDataGrid-filler,
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-topContainer .MuiDataGrid-scrollbarFiller {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeaders {
+  border-bottom: 1px solid var(--table-border-color) !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeaders,
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeaderRow,
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-topContainer {
+  min-height: 40px !important;
+  max-height: 40px !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeader {
+  height: 40px !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-columnHeaderTitle {
+  color: var(--text-primary-color) !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-virtualScrollerRenderZone {
+  border-top: 0 !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-row {
+  border-bottom: 1px solid var(--table-border-color) !important;
+  border-radius: 0 !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-row:last-child {
+  border-bottom: 0 !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-cell {
+  border-bottom: 0 !important;
+  border-radius: 0 !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-cell.tableColumnWrapText {
+  align-items: flex-start !important;
+  padding-top: 14px !important;
+  padding-bottom: 14px !important;
+}
+
+.MuiDataGrid-root.governed-change-grid .MuiDataGrid-row:hover {
+  background-color: transparent !important;
+  transition: none;
+}
+
+.text-secondary-color {
+  color: var(--text-secondary-color) !important;
+}
+
+.text-placeholder-color {
+  color: var(--text-placeholder-color) !important;
+}
+
+.MuiDataGrid-cellContent {
+
+  font-weight: 200;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+  color: var(--text-secondary-color);
+  text-decoration: none !important;
+}
+
+/* --- Bloque 2: Estilos adicionales de DataGrid y Grid (líneas 1041 - 1357 de index.css) --- */
+
+.Grid-main {
+  border: 1px solid;
+  border-color: hsl(var(--border)) !important;
+  border-radius: 15px !important;
+}
+
+.Grid-main-root {
+  --unstable_DataGrid-radius: 4px;
+  --unstable_DataGrid-headWeight: 500;
+  --unstable_DataGrid-overlayBackground: rgba(255, 255, 255, 0.38);
+  background-color: transprent !important;
+  border-width: 1px;
+  border-top-width: 0px;
+  border-right-width: 0px;
+  border-bottom-width: 1px;
+  border-left-width: 0px;
+  border-style: solid;
+  border-top-style: solid;
+  border-right-style: solid;
+  border-bottom-style: solid;
+  border-left-style: solid;
+  border-color: transparent;
+  border-top-color: transparent;
+  border-right-color: transparent;
+  border-bottom-color: rgb(224, 224, 224);
+  border-left-color: transparent;
+  border-radius: var(--unstable_DataGrid-radius);
+  color: rgba(0, 0, 0, 0.87);
+  font-family: "Roboto", "Helvetica", "Arial", sans-serif;
+  font-weight: 400;
+  font-size: 0.875rem;
+  line-height: 1.43;
+  letter-spacing: 0.01071em;
+  outline: none;
+  height: 100%;
+}
+
+.MuiDataGrid-main {
+  /* border : 1px solid; */
+  border-color: hsl(var(--border-color)) !important;
+  border-radius: 15px !important;
+  /* max-height: 67vh;*/
+}
+
+/* Evita duplicar el indicador sólo cuando el encabezado ya tiene un botón de ordenamiento propio. */
+.MuiDataGrid-columnHeader--sortable:has(button[aria-label^="Ordenar "], button[aria-label^="Quitar orden "]) .MuiDataGrid-iconButtonContainer {
+  display: none !important;
+}
+
+/* Indicador nativo de ordenamiento MUI alineado con SortableColumnButton */
+.MuiDataGrid-columnHeader--sortable .MuiDataGrid-iconButtonContainer {
+  margin-left: 0.375rem !important;
+}
+
+.MuiDataGrid-columnHeader--sortable .MuiDataGrid-iconButtonContainer .MuiIconButton-root {
+  padding: 0 !important;
+  color: inherit !important;
+  background: transparent !important;
+}
+
+.MuiDataGrid-columnSeparator {
+  visibility: visible !important;
+  display: flex !important;
+  color: transparent !important;
+  cursor: col-resize !important;
+  width: 14px !important;
+  right: -7px !important;
+  z-index: 10 !important;
+  transition: color 150ms ease, opacity 150ms ease;
+}
+
+.MuiDataGrid-columnSeparator--resizable {
+  cursor: col-resize !important;
+}
+
+.MuiDataGrid-columnHeader:hover .MuiDataGrid-columnSeparator {
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: var(--border-soft) !important;
+}
+
+.MuiDataGrid-columnSeparator:hover,
+.MuiDataGrid-columnSeparator--resizable:hover {
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #64748b !important;
+}
+
+.MuiDataGrid-columnSeparator--resizing,
+.MuiDataGrid-columnSeparator--resizing .MuiDataGrid-iconSeparator {
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #475569 !important;
+}
+
+.border-soft {
+  border-color: var(--border-soft) !important;
+}
+
+.border-input-border-soft {
+  border-color: var(--input-border-soft);
+}
+
+.background-muted {
+  background-color: rgba(245, 245, 245, 0.568) !important;
+}
+
+.background-muted-hover:hover {
+  background-color: var(--border-soft) !important;
+}
+
+/* === Batch Selection Row Styles (Amalgamación Continua de Filas Seleccionadas) === */
+.splitLayout-row--batch-selected {
+  background-color: var(--item-batch-selected-bg) !important;
+  border-color: var(--item-batch-selected-border) !important;
+  border-radius: var(--item-batch-selected-radius, 8px);
+  position: relative;
+  transition: background-color 150ms ease, border-radius 150ms ease;
+}
+
+.splitLayout-row--batch-selected:hover {
+  background-color: var(--item-batch-selected-hover) !important;
+}
+
+/* Si el vecino anterior está seleccionado: quita bordes y radios superiores para amalgamar hacia arriba */
+.splitLayout-row--batch-selected+.splitLayout-row--batch-selected {
+  border-top-left-radius: 0px !important;
+  border-top-right-radius: 0px !important;
+  border-top: none !important;
+}
+
+/* Si el vecino siguiente está seleccionado: quita bordes y radios inferiores para amalgamar hacia abajo */
+.splitLayout-row--batch-selected:has(+ .splitLayout-row--batch-selected) {
+  border-bottom-left-radius: 0px !important;
+  border-bottom-right-radius: 0px !important;
+  border-bottom: none !important;
+}
+
+/* Forzar el color de la línea de separación interna si existe */
+.MuiDataGrid-iconSeparator {
+  color: inherit !important;
+}
+
+/* === Selector Item (List / Dual List) Selected State === */
+.selector-item-row--selected {
+  background-color: var(--selector-item-selected-bg) !important;
+  border-color: var(--selector-item-selected-border) !important;
+}
+
+.selector-item-row--selected:hover {
+  background-color: var(--selector-item-selected-hover-bg, var(--selector-item-selected-bg)) !important;
+  border-color: var(--selector-item-selected-hover-border, var(--selector-item-selected-border)) !important;
+}
+
+.selector-item-primary-pill {
+  background-color: var(--selector-item-primary-pill-bg) !important;
+  border-color: var(--selector-item-primary-pill-border) !important;
+  color: var(--selector-item-primary-pill-color) !important;
+}
+
+.person-assignment-row--deletion-pending {
+  background-color: var(--person-assignment-pending-bg) !important;
+  border-color: var(--person-assignment-pending-border) !important;
+  border-style: solid !important;
+  border-width: 1px !important;
+  box-shadow: none !important;
+  opacity: 0.9 !important;
+}
+
+.person-assignment-row--deletion-pending:hover {
+  background-color: var(--person-assignment-pending-hover-bg) !important;
+  border-color: var(--person-assignment-pending-hover-border) !important;
+}
+
+.dark .person-assignment-row--deletion-pending {
+  background-color: rgba(24, 24, 27, 0.7) !important;
+  border-color: rgba(63, 63, 70, 0.5) !important;
+}
+
+.person-assignment-pending-pill {
+  background-color: var(--person-assignment-pending-pill-bg) !important;
+  border-color: var(--person-assignment-pending-pill-border) !important;
+  color: var(--person-assignment-pending-pill-color) !important;
+}
+
+.dark .person-assignment-pending-pill {
+  background-color: rgba(120, 53, 15, 0.3) !important;
+  border-color: rgba(180, 83, 9, 0.4) !important;
+  color: #fbbf24 !important;
+}
+
+.MuiDataGrid-columnHeaderTitleContainer {
+  background-color: transparent !important;
+}
+
+.MuiDataGrid-columnHeaders {
+  border-radius: 0px !important;
+}
+
+.MuiDataGrid-row--lastVisible {
+  border-bottom: 0px !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeaders,
+.MuiDataGrid-root .MuiDataGrid-columnHeaderRow,
+.MuiDataGrid-root .MuiDataGrid-topContainer,
+.MuiDataGrid-root .MuiDataGrid-topContainer .MuiDataGrid-filler,
+.MuiDataGrid-root .MuiDataGrid-topContainer .MuiDataGrid-scrollbarFiller,
+.MuiDataGrid-columnHeaders,
+.MuiDataGrid-columnHeaderRow {
+  line-height: normal !important;
+  background-color: var(--datagrid-header-bg) !important;
+  background-image: none !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-row--borderBottom .MuiDataGrid-columnHeader,
+.MuiDataGrid-root .MuiDataGrid-topContainer .MuiDataGrid-row--borderBottom .MuiDataGrid-filler,
+.MuiDataGrid-root .MuiDataGrid-topContainer .MuiDataGrid-row--borderBottom .MuiDataGrid-scrollbarFiller,
+.MuiDataGrid-root .MuiDataGrid-columnHeaders {
+  border-bottom: 1px solid var(--table-border-color) !important;
+}
+
+/* borde top de la tabla */
+.MuiDataGrid-columnHeader {
+  border-radius: 0px !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.MuiDataGrid-virtualScrollerRenderZone {
+  border-top: 1px solid var(--background-color) !important;
+}
+
+.MuiDataGrid-main,
+.MuiDataGrid-root {
+  border-top: 0px !important;
+}
+
+/* Specific height for standard DataGrid HEADER to match recursive's visual height */
+.MuiDataGrid-root .MuiDataGrid-columnHeaders,
+.MuiDataGrid-root .MuiDataGrid-columnHeaderRow,
+.MuiDataGrid-root .MuiDataGrid-topContainer {
+  max-height: 40px !important;
+}
+
+.MuiDataGrid-columnHeader {
+  height: 40px !important;
+  align-items: center !important;
+}
+
+.MuiDataGrid-columnHeader:last-child {
+  border-right: none !important;
+}
+
+/* Standardized borders for both table types */
+.MuiDataGrid-withBorderColor {
+  border-color: var(--table-border-color) !important;
+}
+
+.MuiDataGrid-root {
+  background-color: transparent !important;
+}
+
+/* .MuiDataGrid-columnHeaders::after{
+ content: "";
+ position: absolute;
+ left: 0;
+ right: 0;
+ bottom: 0;
+ height: 1px;
+ background-image: linear-gradient(to right, transparent, var(--bg-neutral-flat-2), transparent );
+} */
+
+.MuiDataGrid-row.MuiDataGrid-row--firstVisible {
+  border-top: 0px;
+}
+
+.MuiDataGrid-root {
+  border: none !important;
+}
+
+.MuiDataGrid-main {
+  border-radius: 0px !important;
+  border-top: 0px !important;
+}
+
+.MuiDataGrid-row::after,
+.MuiBetter-row::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 0px;
+  border-bottom: 0px solid hsl(var(--muted)) !important;
+}
+
+
+
+.MuiBetter-row {
+  border-color: var(--x-popover-background);
+}
+
+.MuiDataGrid-row:hover,
+.MuiBetter-row:hover,
+.Mui-row:hover {
+  background-color: hsl(var(--muted) /0.8) !important;
+  transition: background-color 0.2s ease;
+}
+
+[data-theme="dark"] .MuiDataGrid-row:hover,
+[data-theme="dark"] .MuiBetter-row:hover,
+[data-theme="dark"] .Mui-row:hover {
+  background-color: hsl(var(--muted) /0.4) !important;
+  transition: background-color 0.2s ease;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeader[data-field="actions"] {
+  z-index: 20 !important;
+}
+
+/* === Selection Column Styling for DataGrid (MUI & RecursiveFlexTable) === */
+.MuiDataGrid-root .MuiDataGrid-columnHeader[data-field="__selection__"],
+.MuiDataGrid-root .MuiDataGrid-cell[data-field="__selection__"] {
+  padding: 0 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: visible !important;
+  line-height: 1 !important;
+}
+
+/* Reserva un gutter inicial sin aumentar la separación con la primera columna. */
+[data-field="__selection__"] .selection-checkbox-container {
+  box-sizing: border-box;
+  padding-left: 10px !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-cell[data-field="__selection__"] * {
+  line-height: 1 !important;
+}
+
+/* Revelar el checkbox cuando se hace hover en cualquier parte de la fila o cabecera */
+.MuiDataGrid-row:hover .MuiDataGrid-cell[data-field="__selection__"] .selection-checkbox-container,
+.MuiDataGrid-columnHeaders:hover .MuiDataGrid-columnHeader[data-field="__selection__"] .selection-checkbox-container,
+.recursive-flex-table-row:hover .selection-checkbox-container,
+.recursive-flex-table-header:hover .selection-checkbox-container {
+  opacity: 1 !important;
+}
+
+/* Borde gris garantizado en reposo cuando aparece en hover de fila */
+.MuiDataGrid-root [data-field="__selection__"] [data-slot="checkbox"],
+[data-field="__selection__"] [data-slot="checkbox"] {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 1px solid #cbd5e1 !important;
+  background-color: #ffffff;
+  border-radius: 4px;
+  transition: border-color 150ms ease, background-color 150ms ease;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
+}
+
+.MuiDataGrid-root [data-field="__selection__"] [data-slot="checkbox-indicator"],
+[data-field="__selection__"] [data-slot="checkbox-indicator"] {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+  height: 100% !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 1 !important;
+}
+
+/* Borde violeta al hacer hover directo sobre el checkbox */
+.MuiDataGrid-root [data-field="__selection__"] [data-slot="checkbox"]:hover,
+[data-field="__selection__"] [data-slot="checkbox"]:hover,
+.selection-checkbox-container:hover [data-slot="checkbox"] {
+  border-color: #5e6ad2 !important;
+  background-color: rgba(94, 106, 210, 0.08) !important;
+}
+
+/* Relleno violeta sólido y check blanco cuando está seleccionado */
+.MuiDataGrid-root [data-field="__selection__"] [data-slot="checkbox"][data-checked],
+.MuiDataGrid-root [data-field="__selection__"] [data-slot="checkbox"][data-indeterminate] {
+  background-color: #5e6ad2 !important;
+  border-color: #5e6ad2 !important;
+  color: #ffffff !important;
+}
+
+.MuiDataGrid-root [data-field="__selection__"] [data-slot="checkbox"] svg {
+  stroke: #ffffff !important;
+  color: #ffffff !important;
+  stroke-width: 2.5 !important;
+  display: block !important;
+  margin: auto !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeader[data-field="__selection__"] .MuiDataGrid-columnHeaderTitleContainer,
+.MuiDataGrid-root .MuiDataGrid-columnHeader[data-field="__selection__"] .MuiDataGrid-columnHeaderTitleContainerContent {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.MuiDataGrid-root .MuiDataGrid-columnHeader[data-field="__selection__"] .MuiDataGrid-columnSeparator {
+  display: none !important;
+}
+
+.MuiDataGrid-root {
+  max-height: none;
+}
+
+.MuiDataGrid-cell {
+  line-height: 20px !important;
+}
+
+.MuiDataGrid-virtualScroller {
+  border-bottom: 0px !important;
+}
+
+.MuiDataGrid-topContainer {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 40 !important;
+}
+
+/* La altura del grid no debe depender de la cantidad de filas renderizadas. */
+.sharedDataGrid.sharedDataGridSm {
+  min-height: 540px;
+  max-height: 540px;
+}
+
+.sharedDataGrid.sharedDataGridFull {
+  height: 100%;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 100%;
+}
+
+.peopleDirectoryPanel {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.TableWrap.personDirectoryTableWrap {
+  height: auto;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+
+.sharedDataGrid.sharedDataGridSm.personDirectoryDataGrid {
+  height: 100%;
+  min-height: 0;
+  max-height: none;
+}
+
+.peopleDirectoryPanel>.sharedPagination {
+  flex: 0 0 auto;
+}
+
+/* Encabezados y contenido multilínea sólo en columnas que piden ajuste de texto. */
+.MuiDataGrid-columnHeader.tableColumnWrapText .MuiDataGrid-columnHeaderTitle,
+.MuiDataGrid-cell.tableColumnWrapText .truncate,
+.MuiDataGrid-cell.tableColumnWrapText .whitespace-nowrap {
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}
+
+.MuiDataGrid-cell.tableColumnWrapText {
+  white-space: normal;
+  line-height: 1.25;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.MuiDataGrid-cell.tableColumnWrapText .governedOperationStatusCell {
+  flex-wrap: nowrap;
+  width: 100%;
+}
+
+.MuiDataGrid-cell.tableColumnWrapText a {
+  display: inline-flex;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.MuiDataGrid-cell.tableColumnWrapText .sharedPill {
+  height: auto;
+  min-height: 24px;
+  min-width: 0;
+  max-width: 100%;
+  flex-shrink: 1;
+  white-space: normal;
+  line-height: 1.25;
+  text-align: left;
+}
+
+.MuiDataGrid-cell.tableColumnWrapText .sharedPill>svg {
+  flex-shrink: 0;
+}
+
+/* Encabezado opt-in para la tabla principal de un tab. */
+.sharedDataTableHeaderEmphasized .recursive-flex-table-header {
+  background-color: var(--datagrid-header-bg) !important;
+  border-top: 1px solid var(--border-soft) !important;
+  border-bottom: 1px solid var(--border-soft) !important;
+  border-radius: 0 !important;
+}
+
+/* Encabezado marcado opt-in: usa la misma superficie canónica de los drawers. */
+.sharedDataGrid.sharedDataGridHeaderEmphasized .MuiDataGrid-topContainer {
+  background-color: transparent !important;
+}
+
+.sharedDataGrid.sharedDataGridHeaderEmphasized .MuiDataGrid-columnHeaders,
+.sharedDataGrid.sharedDataGridHeaderEmphasized .MuiDataGrid-columnHeaderRow,
+.sharedDataGrid.sharedDataGridHeaderEmphasized .MuiDataGrid-topContainer .MuiDataGrid-filler,
+.sharedDataGrid.sharedDataGridHeaderEmphasized .MuiDataGrid-topContainer .MuiDataGrid-scrollbarFiller {
+  background-color: var(--datagrid-header-bg) !important;
+}
+
+.sharedDataGrid.sharedDataGridHeaderEmphasized .MuiDataGrid-columnHeaders {
+  overflow: hidden;
+  border-top: 1px solid var(--border-soft) !important;
+  border-bottom: 1px solid var(--border-soft) !important;
+  border-radius: 0 !important;
+}

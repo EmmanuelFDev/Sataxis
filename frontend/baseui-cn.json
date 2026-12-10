@@ -1,0 +1,7 @@
+{
+  "componentsPath": "y",
+  "utilsPath": "src/lib/utils",
+  "globalCss": "src/app/globals.css",
+  "tailwind": true,
+  "rsc": false
+}

@@ -1,0 +1,33 @@
+/* ─────────────────────────────────────────────────────────
+ * StreamingText Component Styles & Animations
+ * ───────────────────────────────────────────────────────── */
+
+@keyframes stream-in {
+  0% {
+    opacity: 0;
+    filter: blur(4px);
+    transform: translateY(2px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0px);
+    transform: translateY(0px);
+  }
+}
+
+@keyframes streaming-cursor-blink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.stream-in {
+  animation: stream-in 420ms cubic-bezier(0.22, 0.61, 0.25, 1) both;
+}
+
+.streaming-cursor {
+  animation: streaming-cursor-blink 800ms infinite ease-in-out;
+}

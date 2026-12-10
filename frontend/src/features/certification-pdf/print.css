@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@page { size: A4 landscape; }
+:root { --background-color: white; --destructive: #ef4444; --primary: #3b82f6; }
+body { margin: 0; background: white; color: var(--text-primary-color); font-family: 'Inter Variable', 'Segoe UI', sans-serif; font-size: 13.33px; line-height: 1.5; }
+* { box-sizing: border-box; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+h1 { font-size: 24px; font-weight: 650; margin: 6mm 0 2mm; }
+h2 { font-size: 22px; font-weight: 650; display: flex; align-items: center; gap: 2mm; margin: 0 0 4mm; break-after: avoid; }
+h2 svg { width: 18px; color: var(--text-secondary-color); }
+h3 { font-size: 14px; font-weight: 650; margin: 3mm 0 2mm; break-after: avoid; }
+p { margin: 1.5mm 0; white-space: pre-line; overflow-wrap: anywhere; }
+.pdf-brand { font-size: 13px; font-weight: 600; color: var(--text-secondary-color); letter-spacing: .3px; }
+.pdf-meta, .pdf-note, .pdf-empty { color: var(--text-secondary-color); }
+.pdf-meta, .pdf-note { font-size: 12px; }
+.pdf-note { padding: 2mm 3mm; border-left: 2px solid var(--border-color); margin: 3mm 0; }
+.pdf-chapter { break-before: page; }
+.pdf-chapter-compact { break-before: auto; margin-top: 5mm; }
+.pdf-chapter-compact h2 { break-after: avoid; }
+.pdf-chapter > h2 + .pdf-note { break-after: avoid; }
+.pdf-chapter-resumen .pdf-properties { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 2mm 0; gap: 2mm; break-inside: avoid; }
+.pdf-cover { min-height: 155mm; }
+.pdf-cover nav { margin-top: 4mm; display: grid; grid-template-columns: 1fr 1fr; gap: 1mm; }
+a { color: var(--text-primary-color); text-decoration: none; }
+.pdf-cover nav a { display: flex; align-items: center; gap: 2mm; padding: 2mm; border-bottom: 1px solid var(--border-soft); }
+.pdf-cover .pdf-properties { margin: 2mm 0; gap: 2mm 6mm; font-size: 12px; }
+.pdf-cover nav svg { width: 16px; color: var(--text-secondary-color); }
+.pdf-properties { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; margin: 4mm 0; }
+.pdf-properties strong { display: block; color: var(--text-secondary-color); font-weight: 500; margin-bottom: 1mm; }
+.pdf-properties span { display: block; white-space: pre-line; }
+.pdf-section { margin: 4mm 0; }
+.pdf-person { break-before: auto; margin-top: 5mm; }
+.pdf-person-header { break-inside: avoid; break-after: avoid; }
+.pdf-person-header + .pdf-properties { break-inside: avoid; }
+.pdf-row-link { font-weight: 600; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 2mm 0 3.5mm; font-size: 12px; }
+thead { display: table-header-group; }
+th { text-align: left; color: var(--text-secondary-color); font-weight: 600; background: var(--background-muted); padding: 2mm; border-bottom: 1px solid var(--border-color); }
+td { padding: 1.5mm 2mm; border-bottom: 1px solid var(--border-soft); vertical-align: top; white-space: pre-wrap; overflow-wrap: anywhere; }
+tr { break-inside: avoid; }
+td .sharedPill { white-space: normal; text-align: left; max-width: 100%; }
+.pdf-access-detail { margin: 4mm 0; border-top: 1px solid var(--border-soft); padding-top: 2mm; }
+.pdf-access-detail h3 { margin-top: 1mm; }
+.pdf-person-accesses .pdf-access-detail { margin: 0; padding: 0; border: 0; }
+.pdf-person-accesses .pdf-properties { margin: 2mm 0; gap: 2mm 6mm; }
+.pdf-person-accesses h3 { margin: 1mm 0; }
+.pdf-person-accesses td { padding: 2mm 0; }
+.pdf-access-sources { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
+.pdf-person .pdf-chapter { break-before: auto; }
+.certificationSummaryKpis { border-bottom: 1px solid var(--border-soft); padding-bottom: 4mm; }
+.certificationSummaryKpis > * { break-inside: avoid; }
+.certificationSummaryScope button { cursor: default; }
+.certificationSummaryScope .sidebarTriangle { display: none !important; }
+.certificationSummaryScope > div:nth-child(2) { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 6mm !important; }
+.certificationSummaryScope .grid .grid { grid-template-columns: 1fr !important; gap: 1mm !important; }
+.truncate { white-space: normal !important; overflow: visible !important; text-overflow: clip !important; }
+.pdf-person-first { break-before: auto; }
+@media screen { body { width: 273mm; margin: 12mm auto; } .pdf-chapter, .pdf-person { margin-top: 12mm; } }
