@@ -7,9 +7,6 @@ principales:
 - `frontend/`: interfaz web React y TypeScript.
 - `backend/`: API, Worker, instalador de base de datos y proyectos .NET 8.
 
-La documentación académica, el manual de usuario, la presentación y el
-instalador compilado se distribuyen como parte de la entrega institucional.
-
 ## Requisitos de desarrollo
 
 - Node.js 24 para el frontend.
